@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d4b5ct1b4t64i"
+path="res://.godot/imported/idoberg-bells-melody-loop-266598.mp3-556b92347c5654ccfdccf7e32be9e410.mp3str"
+
+[deps]
+
+source_file="res://PIERRE menhir/idoberg-bells-melody-loop-266598.mp3"
+dest_files=["res://.godot/imported/idoberg-bells-melody-loop-266598.mp3-556b92347c5654ccfdccf7e32be9e410.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
