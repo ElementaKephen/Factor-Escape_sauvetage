@@ -127,18 +127,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035544872, -0.0033454895, -
 shape = SubResource("BoxShape3D_s6xk0")
 
 [node name="GrabPointHandLeft" parent="." index="2" unique_id=1287799616 instance=ExtResource("3_kewfx")]
-transform = Transform3D(-0.0412479, 0.99089, -0.128202, -5.60865e-09, 0.128311, 0.991734, 0.999149, 0.040907, -0.00529256, -0.05506654, -0.0835771, 0.0177133)
+transform = Transform3D(-0.0412479, 0.99089, -0.128202, -5.60865e-09, 0.128311, 0.991734, 0.999149, 0.040907, -0.00529256, -0.013166014, -0.0835771, 0.0177133)
 mode = 1
 
 [node name="GrabPointHandRight" parent="." index="3" unique_id=535564727 instance=ExtResource("4_ltbc2")]
-transform = Transform3D(0.0412479, 0.99089, -0.128202, 0, 0.128311, 0.991734, 0.999149, -0.0409069, 0.00529256, -0.055297047, -0.084, -0.018)
+transform = Transform3D(0.0412479, 0.99089, -0.128202, 0, 0.128311, 0.991734, 0.999149, -0.0409069, 0.00529256, -0.01339652, -0.084, -0.018)
 mode = 1
 
 [node name="GrabPointGripLeft" parent="." index="4" unique_id=1998061889 instance=ExtResource("3_kewfx")]
-transform = Transform3D(0.0412478, -0.99089, 0.128202, -5.60865e-09, 0.128311, 0.991734, -0.999149, -0.0409069, 0.00529255, -0.16452253, -0.084, -0.018)
+transform = Transform3D(0.0412478, -0.99089, 0.128202, -5.60865e-09, 0.128311, 0.991734, -0.999149, -0.0409069, 0.00529255, -0.122622, -0.084, -0.018)
 
 [node name="GrabPointGripRight" parent="." index="5" unique_id=730299226 instance=ExtResource("4_ltbc2")]
-transform = Transform3D(-0.041248, -0.99089, 0.128202, 0, 0.128311, 0.991734, -0.999149, 0.040907, -0.00529257, -0.16465953, -0.084, 0.018)
+transform = Transform3D(-0.041248, -0.99089, 0.128202, 0, 0.128311, 0.991734, -0.999149, 0.040907, -0.00529257, -0.122759, -0.084, 0.018)
 
 [node name="HighlightRing" parent="." index="6" unique_id=954481999 instance=ExtResource("5_nelby")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06767719, 0, -0.011869524)
