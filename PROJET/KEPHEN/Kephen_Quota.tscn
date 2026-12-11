@@ -31,7 +31,8 @@
 [ext_resource type="PackedScene" uid="uid://diyu4g17s0n8g" path="res://scenes/audio_demo/objects/arcade_hoops.tscn" id="29_eoosc"]
 [ext_resource type="Script" uid="uid://dlbs0e24mx2r3" path="res://PROJET/KEPHEN/ProduitRespawn.gd" id="30_kw7d7"]
 [ext_resource type="PackedScene" uid="uid://clta811tt773x" path="res://scenes/pickable_demo/objects/grab_ball.tscn" id="31_kw7d7"]
-[ext_resource type="Script" uid="uid://cpabdiuyif4da" path="res://PROJET/KEPHEN/QuotaV2.gd" id="32_erh0c"]
+[ext_resource type="Script" uid="uid://qchxrr2snkfk" path="res://ConveyorX.gd" id="32_erh0c"]
+[ext_resource type="Script" uid="uid://eqgn6n0qr3a6" path="res://ConveyorY.gd" id="33_aqywt"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_kw7d7"]
 animation = &"Grip"
@@ -124,7 +125,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_L" parent="XROrigin3D/LeftHand/LeftPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, -0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=700267640]
+[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=1978201766]
 bones/1/rotation = Quaternion(0.323537, -2.5658142e-05, -0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, -0.04151748, -0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, 0.02097099, 0.010327632, 0.9986392)
@@ -242,7 +243,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_R" parent="XROrigin3D/RightHand/RightPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=1676656889]
+[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=873276685]
 bones/1/rotation = Quaternion(0.323537, 2.5658142e-05, 0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, 0.04151748, 0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, -0.020970985, -0.010327632, 0.9986392)
@@ -436,7 +437,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.497973)
 shape = SubResource("BoxShape3D_kw7d7")
 
 [node name="Conveyor" type="StaticBody3D" parent="." index="7" unique_id=129142866]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.41045475, -3.78)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.41, -4)
 script = ExtResource("32_erh0c")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor" index="0" unique_id=892469048]
@@ -465,7 +466,31 @@ text = "/10"
 [node name="ConveyorStart" type="Node3D" parent="Conveyor" index="5" unique_id=1843058728]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22799999, 0.7105453, 2.4588861)
 
+[node name="Conveyor2" type="StaticBody3D" parent="." index="8" unique_id=1037519904]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.5, 0.41, -1.51)
+script = ExtResource("33_aqywt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor2" index="0" unique_id=1166127138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.50821495, 0, 2.5)
+shape = SubResource("BoxShape3D_0n5nk")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Conveyor2" index="1" unique_id=130933912]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 2.498)
+mesh = SubResource("BoxMesh_kw7d7")
+skeleton = NodePath("../../Conveyor2")
+
+[node name="Area3D" type="Area3D" parent="Conveyor2" index="2" unique_id=2138306648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2.494)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor2/Area3D" index="0" unique_id=1812955328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5251312, -0.066986084, 0)
+shape = SubResource("BoxShape3D_aqywt")
+
+[node name="ConveyorStart" type="Node3D" parent="Conveyor2" index="3" unique_id=1035603138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22799999, 0.7105453, 2.4588861)
+
 [connection signal="body_entered" from="Conveyor/Area3D" to="Conveyor" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Conveyor2/Area3D" to="Conveyor2" method="_on_area_3d_body_entered"]
 
 [editable path="XROrigin3D/LeftHand/LeftPhysicsHand"]
 [editable path="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L"]
