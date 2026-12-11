@@ -31,8 +31,7 @@
 [ext_resource type="PackedScene" uid="uid://diyu4g17s0n8g" path="res://scenes/audio_demo/objects/arcade_hoops.tscn" id="29_eoosc"]
 [ext_resource type="Script" uid="uid://dlbs0e24mx2r3" path="res://PROJET/KEPHEN/ProduitRespawn.gd" id="30_kw7d7"]
 [ext_resource type="PackedScene" uid="uid://clta811tt773x" path="res://scenes/pickable_demo/objects/grab_ball.tscn" id="31_kw7d7"]
-[ext_resource type="Script" uid="uid://qchxrr2snkfk" path="res://ConveyorX.gd" id="32_erh0c"]
-[ext_resource type="Script" uid="uid://eqgn6n0qr3a6" path="res://ConveyorY.gd" id="33_aqywt"]
+[ext_resource type="PackedScene" uid="uid://ctltchlf2j2r4" path="res://addons/xr-simulator/XRSimulator.tscn" id="34_aqywt"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_kw7d7"]
 animation = &"Grip"
@@ -102,9 +101,6 @@ node_connections = [&"output", 0, &"Grip", &"Grip", 0, &"Trigger", &"Grip", 1, &
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0n5nk"]
 size = Vector3(2.0103188, 1, 1)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_aqywt"]
-size = Vector3(1.9480286, 0.7665405, 1)
 
 [node name="InteractablesDemo" unique_id=1939910899 instance=ExtResource("1_fpx16")]
 script = ExtResource("2_t33dl")
@@ -438,7 +434,7 @@ shape = SubResource("BoxShape3D_kw7d7")
 
 [node name="Conveyor" type="StaticBody3D" parent="." index="7" unique_id=129142866]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.41, -4)
-script = ExtResource("32_erh0c")
+constant_linear_velocity = Vector3(1, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor" index="0" unique_id=892469048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.50821495, 0, 2.5)
@@ -448,27 +444,20 @@ shape = SubResource("BoxShape3D_0n5nk")
 transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 2.498)
 mesh = SubResource("BoxMesh_kw7d7")
 
-[node name="Area3D" type="Area3D" parent="Conveyor" index="2" unique_id=1607567502]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2.494)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor/Area3D" index="0" unique_id=1977198703]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5251312, -0.066986084, 0)
-shape = SubResource("BoxShape3D_aqywt")
-
-[node name="LabelCounter" type="Label3D" parent="Conveyor" index="3" unique_id=1773048632]
+[node name="LabelCounter" type="Label3D" parent="Conveyor" index="2" unique_id=1773048632]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 4, -1.3079329, 0.8141751, 2.0166008)
 text = "0"
 
-[node name="Label3D2" type="Label3D" parent="Conveyor" index="4" unique_id=2110621513]
+[node name="Label3D2" type="Label3D" parent="Conveyor" index="3" unique_id=2110621513]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 4, -0.86489546, 0.8145453, 2.0162597)
 text = "/10"
 
-[node name="ConveyorStart" type="Node3D" parent="Conveyor" index="5" unique_id=1843058728]
+[node name="ConveyorStart" type="Node3D" parent="Conveyor" index="4" unique_id=1843058728]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22799999, 0.7105453, 2.4588861)
 
 [node name="Conveyor2" type="StaticBody3D" parent="." index="8" unique_id=1037519904]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.5, 0.41, -1.51)
-script = ExtResource("33_aqywt")
+constant_linear_velocity = Vector3(0, 0, -1)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor2" index="0" unique_id=1166127138]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.50821495, 0, 2.5)
@@ -479,18 +468,10 @@ transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 2.498)
 mesh = SubResource("BoxMesh_kw7d7")
 skeleton = NodePath("../../Conveyor2")
 
-[node name="Area3D" type="Area3D" parent="Conveyor2" index="2" unique_id=2138306648]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2.494)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor2/Area3D" index="0" unique_id=1812955328]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5251312, -0.066986084, 0)
-shape = SubResource("BoxShape3D_aqywt")
-
-[node name="ConveyorStart" type="Node3D" parent="Conveyor2" index="3" unique_id=1035603138]
+[node name="ConveyorStart" type="Node3D" parent="Conveyor2" index="2" unique_id=1035603138]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22799999, 0.7105453, 2.4588861)
 
-[connection signal="body_entered" from="Conveyor/Area3D" to="Conveyor" method="_on_area_3d_body_entered"]
-[connection signal="body_entered" from="Conveyor2/Area3D" to="Conveyor2" method="_on_area_3d_body_entered"]
+[node name="XRSimulator" parent="." index="9" unique_id=1052383043 instance=ExtResource("34_aqywt")]
 
 [editable path="XROrigin3D/LeftHand/LeftPhysicsHand"]
 [editable path="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L"]

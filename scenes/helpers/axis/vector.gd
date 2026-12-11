@@ -20,6 +20,7 @@ func _on_color_changed():
 
 
 func _on_layers_changed():
+
 		$Stem.layers = layers
 		$Head.layers = layers
 
