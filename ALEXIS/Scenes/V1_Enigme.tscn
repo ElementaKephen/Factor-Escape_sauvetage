@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://h08novo360xl"]
+
+[ext_resource type="PackedScene" uid="uid://qbmx03iibuuu" path="res://addons/godot-xr-tools/staging/scene_base.tscn" id="1_nsas6"]
+[ext_resource type="Material" uid="uid://bhchqeutlu0os" path="res://assets/maps/holodeck/materials/floor.material" id="2_gqlyt"]
+[ext_resource type="PackedScene" uid="uid://bnkpivnu1wjv" path="res://ALEXIS/Scenes/Scene_integration_temporaire.fbx" id="3_il2pv"]
+[ext_resource type="Material" path="res://assets/wahooney.itch.io/blue_grid.tres" id="4_nf4xo"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_715h5"]
+size = Vector2(96, 96)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i37vo"]
+size = Vector3(100, 2, 100)
+
+[sub_resource type="BoxMesh" id="BoxMesh_k370m"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_yggco"]
+points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rvlgl"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_x72m6"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_s1im8"]
+points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ci4tm"]
+
+[node name="SceneBase" unique_id=1278396746 instance=ExtResource("1_nsas6")]
+
+[node name="Ground" type="StaticBody3D" parent="." index="1" unique_id=1035126800]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" index="0" unique_id=449249539]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0)
+layers = 3
+mesh = SubResource("QuadMesh_715h5")
+surface_material_override/0 = ExtResource("2_gqlyt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" index="1" unique_id=2627580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+shape = SubResource("BoxShape3D_i37vo")
+
+[node name="Scene_integration_temporaire" parent="." index="2" unique_id=1320030998 instance=ExtResource("3_il2pv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.645508, 0.929111, 3.3357153)
+
+[node name="Walls" type="Node3D" parent="." index="3" unique_id=677998629]
+
+[node name="Wall_01" type="MeshInstance3D" parent="Walls" index="0" unique_id=998564062]
+transform = Transform3D(1, 0, 0, 0, 3, 0, 0, 0, 5.345, 25.984505, 2.013491, 3.2759843)
+mesh = SubResource("BoxMesh_k370m")
+surface_material_override/0 = ExtResource("4_nf4xo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall_01" index="0" unique_id=2036229886]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_yggco")
+
+[node name="Wall_02" type="MeshInstance3D" parent="Walls" index="1" unique_id=2128696867]
+transform = Transform3D(2.185, 0, 0, 0, 5, 0, 0, 0, 1, 24.454405, 2.8949406, 0.16520715)
+mesh = SubResource("BoxMesh_rvlgl")
+surface_material_override/0 = ExtResource("4_nf4xo")
+
+[node name="Wall_Door" type="MeshInstance3D" parent="Walls" index="2" unique_id=1670515520]
+transform = Transform3D(1.695, 0, 0, 0, 2.815, 0, 0, 0, 1, 24.811157, 2.106971, 6.3457723)
+mesh = SubResource("BoxMesh_x72m6")
+surface_material_override/0 = ExtResource("4_nf4xo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Walls/Wall_Door" index="0" unique_id=1502925359]
+shape = SubResource("ConvexPolygonShape3D_s1im8")
+
+[node name="Wall_03" type="MeshInstance3D" parent="Walls" index="3" unique_id=1116968006]
+transform = Transform3D(1.05, 0, 0, 0, 2.565, 0, 0, 0, 1, 22.845114, 4.114619, 0.16574615)
+mesh = SubResource("BoxMesh_ci4tm")
+surface_material_override/0 = ExtResource("4_nf4xo")

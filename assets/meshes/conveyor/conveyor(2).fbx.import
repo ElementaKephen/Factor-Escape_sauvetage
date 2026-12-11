@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cxmm6fqfx5qq2"
-path="res://.godot/imported/Convoyeurs_cuve.fbx-5ae0bdec80470d8237bae954fbd01fc4.scn"
+uid="uid://btwlgjm2jbe7t"
+path="res://.godot/imported/conveyor(2).fbx-a1ac4c28effb43113864fd3d0173b2ce.scn"
 
 [deps]
 
-source_file="res://assets/meshes/conveyor/Convoyeurs_cuve.fbx"
-dest_files=["res://.godot/imported/Convoyeurs_cuve.fbx-5ae0bdec80470d8237bae954fbd01fc4.scn"]
+source_file="res://assets/meshes/conveyor/conveyor(2).fbx"
+dest_files=["res://.godot/imported/conveyor(2).fbx-a1ac4c28effb43113864fd3d0173b2ce.scn"]
 
 [params]
 

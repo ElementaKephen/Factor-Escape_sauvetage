@@ -24,7 +24,7 @@ run/main_scene.pc="uid://dbeb7yij08a0k"
 
 XRToolsUserSettings="*uid://bqgb8i74tm0t"
 XRToolsRumbleManager="*uid://by853dk86g1qw"
-XrSimulator="*uid://ctltchlf2j2r4"
+XrSimulator="uid://ctltchlf2j2r4"
 
 [editor_plugins]
 
