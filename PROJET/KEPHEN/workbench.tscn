@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dccyiaw1prgsv"]
+
+[ext_resource type="Script" uid="uid://b6biy8q221mfv" path="res://QuotaV3.gd" id="1_i0nfa"]
+[ext_resource type="PackedScene" uid="uid://dbv1hvxufc1al" path="res://assets/meshes/interactables/push_button.tscn" id="2_tnf4r"]
+[ext_resource type="PackedScene" uid="uid://yeljcms2gvxu" path="res://ALEXIS/Scenes/Intégrations/quota.tscn" id="3_wtq7i"]
+[ext_resource type="PackedScene" uid="uid://dpniw5kf38jgv" path="res://ALEXIS/Scenes/Intégrations/brique.tscn" id="4_wqlep"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kw7d7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kw7d7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bysvo"]
+size = Vector3(0.96728516, 0.44506836, 0.38531494)
+
+[node name="Workbench" type="StaticBody3D" unique_id=1005193452]
+script = ExtResource("1_i0nfa")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=871317727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0076909065, 2.5)
+mesh = SubResource("BoxMesh_kw7d7")
+
+[node name="PushButton1" parent="." unique_id=536396450 instance=ExtResource("2_tnf4r")]
+transform = Transform3D(2, 0, 0, 0, 0.70710677, -1.4142135, 0, 0.70710677, 1.4142135, 0, 0.52, 2.9977403)
+
+[node name="Pickable Spawnpoint" type="Node3D" parent="." unique_id=519612296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1761262, 0.72282743, 2.5694227)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1276809561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.497973)
+shape = SubResource("BoxShape3D_kw7d7")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=26220325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.99027157, 0.7930412, 1.4999585)
+collision_layer = 5
+collision_mask = 7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=784026868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016357422, -0.13830566, -0.6975498)
+shape = SubResource("BoxShape3D_bysvo")
+
+[node name="Quota" parent="." unique_id=1041611831 instance=ExtResource("3_wtq7i")]
+transform = Transform3D(-1.3113416e-07, 0, -3, 0, 3, 0, 3, 0, -1.3113416e-07, -0.8096986, 1.4554558, 1.1992521)
+
+[node name="Brique" parent="." unique_id=1195133289 instance=ExtResource("4_wqlep")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6198392, 2.6012638)
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
