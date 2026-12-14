@@ -1,59 +1,76 @@
 extends Node3D
 
-const GROUPE_MAIN := "main_joueur"
-var MELODIE_SECRETE: Array[int] = [0, 3, 2, 0, 0]
+# --- Configuration de la mélodie ---
+const MELODIE_SECRETE: Array[int] = [0, 3, 2, 0, 0]
 var melodie_en_cours: Array[int] = []
 
-@onready var pedals: Array[Area3D] = [
-	$PedalPivot/Pedal1,
-	$PedalPivot/Pedal2,
-	$PedalPivot/Pedal3,
-	$PedalPivot/Pedal4
-]
+# --- Configuration de l'animation ---
+@export var max_angle_deg: float = 20.0 # Angle quand la pédale est enfoncée
+@export var rotation_axis: Vector3 = Vector3.RIGHT # Axe de rotation (X)
+@export var smooth_speed: float = 15.0
 
-@onready var sons: Array[AudioStreamPlayer3D] = [
-	$Son1,
-	$Son2,
-	$Son3,
-	$Son4
-]
+# --- Références à glisser-déposer dans l'inspecteur (plus d'erreur de chemin !) ---
+@export var pivots_pedales: Array[Node3D] # Glissez vos 4 pivots ici
+@export var zones_detection: Array[Area3D] # Glissez vos 4 Area3D ici
+@export var sons: Array[Node] # Glissez Son1, Son2, Son3, Son4 ici
+
+var rotations_initiales: Array[Vector3] = []
+var pedales_enfoncees: Array[bool] = [false, false, false, false]
 
 func _ready() -> void:
-	for i in pedals.size():
-		if pedals[i]:
-			# Détecte aussi bien les Area3D que les corps physiques des mains VR
-			pedals[i].area_entered.connect(_on_pedal_touche.bind(i))
-			pedals[i].body_entered.connect(_on_pedal_touche.bind(i))
+	for i in pivots_pedales.size():
+		if pivots_pedales[i]:
+			rotations_initiales.append(pivots_pedales[i].rotation_degrees)
+		else:
+			rotations_initiales.append(Vector3.ZERO)
+			
+	for i in zones_detection.size():
+		if zones_detection[i]:
+			zones_detection[i].area_entered.connect(_on_zone_entree.bind(i))
+			zones_detection[i].body_entered.connect(_on_zone_entree.bind(i))
+			zones_detection[i].area_exited.connect(_on_zone_sortie.bind(i))
+			zones_detection[i].body_exited.connect(_on_zone_sortie.bind(i))
 
-func _on_pedal_touche(autre: Node3D, index: int) -> void:
-	# Vérifie si le nœud ou l'un de ses parents appartient au groupe de la main
-	if not _est_une_main_joueur(autre):
+func _process(delta: float) -> void:
+	# Anime en douceur chaque pédale selon si elle est touchée ou relâchée
+	for i in pivots_pedales.size():
+		if pivots_pedales[i]:
+			var angle = max_angle_deg if pedales_enfoncees[i] else 0.0
+			var cible = rotations_initiales[i] + (rotation_axis * angle)
+			pivots_pedales[i].rotation_degrees = pivots_pedales[i].rotation_degrees.lerp(cible, delta * smooth_speed)
+
+func _on_zone_entree(autre: Node3D, index: int) -> void:
+	print("Touché par : ", autre.name) # Affiche ce qui touche la pédale
+	if pedales_enfoncees[index]:
 		return
 
-	# Ajoute la note et joue le son correspondant
-	melodie_en_cours.append(index)
+	pedales_enfoncees[index] = true
+	# ... la suite de votre fonction ne change pas ...
+
+	
+	# 1. Jouer le son
 	if index < sons.size() and sons[index]:
 		sons[index].play()
 		
-	print("Mélodie actuelle : ", melodie_en_cours)
+	# 2. Enregistrer la note et vérifier la mélodie
+	melodie_en_cours.append(index)
+	print("Note jouée : ", index, " | Mélodie : ", melodie_en_cours)
 
-	# Vérifie la séquence une fois 5 notes jouées
 	if melodie_en_cours.size() == MELODIE_SECRETE.size():
 		if melodie_en_cours == MELODIE_SECRETE:
-			print("Rococo !")
+			print("SUCCÈS : Rococo !")
 		else:
-			print("pasrococo")
-		
-		# Réinitialise pour le prochain essai
+			print("ÉCHEC : pasrococo")
 		melodie_en_cours.clear()
-	else:
-		print("Notes jouées : ", melodie_en_cours.size(), " / ", MELODIE_SECRETE.size())
 
-# Remonte les parents pour trouver le groupe même si c'est un sous-objet de la main XR qui touche
-func _est_une_main_joueur(node: Node) -> bool:
+func _on_zone_sortie(autre: Node3D, index: int) -> void:
+		pedales_enfoncees[index] = false
+		
+# Détecte automatiquement les mains VR sans avoir besoin de groupe
+func _est_une_main_vr(node: Node) -> bool:
 	var current = node
 	while current:
-		if current.is_in_group(GROUPE_MAIN):
+		if current is XRController3D or "Hand" in current.name:
 			return true
 		current = current.get_parent()
 	return false
