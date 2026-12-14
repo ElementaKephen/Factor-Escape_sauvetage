@@ -1,6 +1,5 @@
 extends StaticBody3D
 @onready var counter = get_node("Quota")
-@onready var conveyor_start = get_node("ConveyorStart")
 @onready var produit = get_node("PickableObject")
 @onready var spawn = get_node("Pickable Spawnpoint")
 
