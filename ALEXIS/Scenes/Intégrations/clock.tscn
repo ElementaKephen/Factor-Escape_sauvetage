@@ -1,5 +1,7 @@
 [gd_scene format=4 uid="uid://dy4rf7r5qwvri"]
 
+[ext_resource type="Script" uid="uid://bsh5ful8jpv8o" path="res://ALEXIS/Scenes/Intégrations/clock.gd" id="1_5hhh0"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_38ojp"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_n4hkh"]
@@ -246,9 +248,10 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_6x20e")
 
 [node name="Horloge" type="Node3D" unique_id=829975122]
+script = ExtResource("1_5hhh0")
 
 [node name="Aiguille" type="MeshInstance3D" parent="." unique_id=1819334673]
-transform = Transform3D(33.33124, 0, 0, 0, -3.9733936e-06, 33.331238, 0, -33.331238, -3.9733936e-06, 1.5628971, 0, -3.29822)
+transform = Transform3D(33.331234, 0, 0, 0, -3.9733923e-06, 33.33123, 0, -33.33123, -3.9733923e-06, 1.5628971, 0, -3.29822)
 mesh = SubResource("ArrayMesh_28wa7")
 skeleton = NodePath("")
 

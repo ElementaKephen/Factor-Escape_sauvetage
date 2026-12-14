@@ -22,6 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://cf56x3ae48loh" path="res://ALEXIS/Scenes/Intégrations/pressurized_pipes.tscn" id="21_nk5cw"]
 [ext_resource type="PackedScene" uid="uid://gac8ywjs84u0" path="res://ALEXIS/Scenes/Intégrations/conveyor.tscn" id="21_tdl00"]
 [ext_resource type="PackedScene" uid="uid://dy4rf7r5qwvri" path="res://ALEXIS/Scenes/Intégrations/clock.tscn" id="22_nk5cw"]
+[ext_resource type="PackedScene" uid="uid://gd5p4ifbwbsx" path="res://ALEXIS/Scenes/Intégrations/gear.tscn" id="23_uvnkc"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_uvnkc"]
 animation = &"Grip"
@@ -249,7 +250,11 @@ title = ExtResource("12")
 
 [node name="V1" type="Node3D" parent="." index="4" unique_id=1721133845]
 
-[node name="Ground" type="StaticBody3D" parent="V1" index="0" unique_id=1383376280]
+[node name="Scene_integration_temporaire" parent="V1" index="0" unique_id=1320030998 instance=ExtResource("19_tdl00")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.645508, 0.929111, 3.3357153)
+visible = false
+
+[node name="Ground" type="StaticBody3D" parent="V1" index="1" unique_id=1383376280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.98985195, 0)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="V1/Ground" index="0" unique_id=2036460605]
@@ -261,10 +266,6 @@ surface_material_override/0 = ExtResource("18_sr5qv")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="V1/Ground" index="1" unique_id=1068615659]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 shape = SubResource("BoxShape3D_148ws")
-
-[node name="Scene_integration_temporaire" parent="V1" index="1" unique_id=1320030998 instance=ExtResource("19_tdl00")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.645508, 0.929111, 3.3357153)
-visible = false
 
 [node name="Walls" type="Node3D" parent="V1" index="2" unique_id=1647856281]
 
@@ -314,6 +315,9 @@ transform = Transform3D(-3.4570297e-07, 0, 1, 0, 1, 0, -1, 0, -3.4570297e-07, 24
 
 [node name="Horloge" parent="V1/Gameplay" index="2" unique_id=829975122 instance=ExtResource("22_nk5cw")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 30.651827, 7.7117176, -0.16075623)
+
+[node name="Gear" parent="." index="5" unique_id=635078004 instance=ExtResource("23_uvnkc")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 23.396273, 1.5388279, 5.250235)
 
 [editable path="XROrigin3D/LeftHand/LeftHand"]
 [editable path="XROrigin3D/LeftHand/LeftHand/Hand_Nails_low_L"]
