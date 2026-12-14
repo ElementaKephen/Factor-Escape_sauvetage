@@ -110,7 +110,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.4662097)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
 far = 300.0
 
-[node name="LeftHand" type="XRController3D" parent="XROrigin3D" unique_id=249235149]
+[node name="LeftHand" type="XRController3D" parent="XROrigin3D" unique_id=249235149 groups=["main_joueur"]]
 transform = Transform3D(1, 0, 0, 0, 0.707107, -0.707107, 0, 0.707107, 0.707107, -0.5, 1, -0.5)
 tracker = &"left_hand"
 pose = &"grip"
@@ -229,7 +229,7 @@ ranged_enable = false
 [node name="ControlPadLocationLeft" parent="XROrigin3D/LeftHand" unique_id=2107509656 instance=ExtResource("7_p1dsf")]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
 
-[node name="RightHand" type="XRController3D" parent="XROrigin3D" unique_id=1383136657]
+[node name="RightHand" type="XRController3D" parent="XROrigin3D" unique_id=1383136657 groups=["main_joueur"]]
 transform = Transform3D(1, 0, 0, 0, 0.707107, -0.707107, 0, 0.707107, 0.707107, 0.5, 1, -0.5)
 tracker = &"right_hand"
 pose = &"grip"
