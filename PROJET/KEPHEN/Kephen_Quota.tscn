@@ -30,8 +30,9 @@
 [ext_resource type="PackedScene" uid="uid://dbv1hvxufc1al" path="res://assets/meshes/interactables/push_button.tscn" id="28_kfuoe"]
 [ext_resource type="PackedScene" uid="uid://diyu4g17s0n8g" path="res://scenes/audio_demo/objects/arcade_hoops.tscn" id="29_eoosc"]
 [ext_resource type="Script" uid="uid://b6biy8q221mfv" path="res://QuotaV3.gd" id="30_0n5nk"]
-[ext_resource type="PackedScene" uid="uid://clta811tt773x" path="res://scenes/pickable_demo/objects/grab_ball.tscn" id="31_kw7d7"]
+[ext_resource type="PackedScene" uid="uid://clt4nn0nnh3xo" path="res://ALEXIS/Scenes/Intégrations/brique.tscn" id="32_erh0c"]
 [ext_resource type="PackedScene" uid="uid://yeljcms2gvxu" path="res://ALEXIS/Scenes/Intégrations/quota.tscn" id="32_kw7d7"]
+[ext_resource type="PackedScene" uid="uid://gac8ywjs84u0" path="res://ALEXIS/Scenes/Intégrations/conveyor.tscn" id="33_erh0c"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_erh0c"]
 animation = &"Grip"
@@ -102,14 +103,11 @@ node_connections = [&"output", 0, &"Grip", &"Grip", 0, &"Trigger", &"Grip", 1, &
 [sub_resource type="BoxShape3D" id="BoxShape3D_bysvo"]
 size = Vector3(0.96728516, 0.44506836, 0.38531494)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_0n5nk"]
-size = Vector3(2.0103188, 1, 1)
-
 [node name="InteractablesDemo" unique_id=1939910899 instance=ExtResource("1_fpx16")]
 script = ExtResource("2_t33dl")
 
 [node name="XROrigin3D" parent="." index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.5754977)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1815276, 0, 0.5754977)
 
 [node name="XRCamera3D" parent="XROrigin3D" index="0"]
 current = true
@@ -356,7 +354,7 @@ transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70
 [node name="ControlPad" parent="XROrigin3D" index="4" unique_id=684892854 instance=ExtResource("13_0cxv4")]
 
 [node name="HolodeckMap" parent="." index="1" unique_id=2035110449 instance=ExtResource("14_yvc65")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0066417456, 0.0044647455, -0.0031359792)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008273482, 0.0224303, -0.009268105)
 
 [node name="MainMenuTeleport" parent="." index="2" unique_id=1441351896 instance=ExtResource("15_b64ub")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
@@ -422,61 +420,29 @@ mesh = SubResource("BoxMesh_kw7d7")
 transform = Transform3D(2, 0, 0, 0, 0.70710677, -1.4142135, 0, 0.70710677, 1.4142135, 0, 0.52, 2.9977403)
 
 [node name="Pickable Spawnpoint" type="Node3D" parent="Workbench" index="2" unique_id=1332593601]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3797014, 0.6804786, 2.5694227)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1761262, 0.72282743, 2.5694227)
 
-[node name="Ball1" parent="Workbench" index="3" unique_id=730974198 groups=["Produit"] instance=ExtResource("31_kw7d7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011954844, 0.8230306, 2.654419)
-axis_lock_angular_x = true
-axis_lock_angular_y = true
-axis_lock_angular_z = true
-linear_damp_mode = 1
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Workbench" index="4" unique_id=626523320]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Workbench" index="3" unique_id=626523320]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.497973)
 shape = SubResource("BoxShape3D_kw7d7")
 
-[node name="Area3D" type="Area3D" parent="Workbench" index="5" unique_id=59696625]
+[node name="Area3D" type="Area3D" parent="Workbench" index="4" unique_id=59696625]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.99027157, 0.7930412, 1.4999585)
 collision_layer = 5
 collision_mask = 7
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Workbench/Area3D" index="0" unique_id=949711122]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016357422, -0.13830566, -0.30734253)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016357422, -0.13830566, -0.6975498)
 shape = SubResource("BoxShape3D_bysvo")
 
-[node name="Quota" parent="Workbench" index="6" unique_id=1041611831 instance=ExtResource("32_kw7d7")]
-transform = Transform3D(-1.7484555e-07, 0, -4, 0, 4, 0, 4, 0, -1.7484555e-07, -0.32750583, 2.2043345, -0.32003927)
+[node name="Quota" parent="Workbench" index="5" unique_id=1041611831 instance=ExtResource("32_kw7d7")]
+transform = Transform3D(-1.7484555e-07, 0, -4, 0, 4, 0, 4, 0, -1.7484555e-07, -0.32750583, 2.2043345, -0.6070366)
 
-[node name="Conveyor" type="StaticBody3D" parent="." index="7" unique_id=129142866]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029148579, 0.46021008, -4)
-constant_linear_velocity = Vector3(1, 0, 0)
+[node name="PickableObject" parent="Workbench" index="6" unique_id=1195133289 instance=ExtResource("32_erh0c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74013186, 2.5896018)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor" index="0" unique_id=892469048]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.50821495, 0, 2.5)
-shape = SubResource("BoxShape3D_0n5nk")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Conveyor" index="1" unique_id=941085561]
-transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 2.498)
-mesh = SubResource("BoxMesh_kw7d7")
-
-[node name="ConveyorStart" type="Node3D" parent="Conveyor" index="2" unique_id=1843058728]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22799999, 0.7105453, 2.4588861)
-
-[node name="Conveyor2" type="StaticBody3D" parent="." index="8" unique_id=1037519904]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.5, 0.40705946, -1.51)
-constant_linear_velocity = Vector3(0, 0, -1)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Conveyor2" index="0" unique_id=1166127138]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.50821495, 0, 2.5)
-shape = SubResource("BoxShape3D_0n5nk")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Conveyor2" index="1" unique_id=130933912]
-transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 2.498)
-mesh = SubResource("BoxMesh_kw7d7")
-skeleton = NodePath("../../Conveyor2")
-
-[node name="ConveyorStart" type="Node3D" parent="Conveyor2" index="2" unique_id=1035603138]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22799999, 0.7105453, 2.4588861)
+[node name="Conveyor" parent="." index="7" unique_id=20494855 instance=ExtResource("33_erh0c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5562449, 0, 0.22654295)
 
 [connection signal="body_entered" from="Workbench/Area3D" to="Workbench" method="_on_area_3d_body_entered"]
 
