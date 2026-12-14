@@ -10,7 +10,7 @@ func _ready() -> void:
 	button.button_pressed.connect(_pressed_the_button)
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
-	counter._counter_plus()
+	counter.counter_plus()
 	produit.set_position(spawn.get_position())
 
 func _pressed_the_button(bouton):
