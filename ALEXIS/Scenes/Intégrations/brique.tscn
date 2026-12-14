@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://clt4nn0nnh3xo"]
+[gd_scene format=4 uid="uid://dpniw5kf38jgv"]
 
 [ext_resource type="Script" uid="uid://bfrlpbsqg5lqr" path="res://addons/godot-xr-tools/objects/pickable.gd" id="1_cqmdx"]
 [ext_resource type="PackedScene" uid="uid://c25yxb0vt53vc" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_hand_left.tscn" id="2_8wc00"]
@@ -40,7 +40,7 @@ shadow_mesh = SubResource("ArrayMesh_js0rg")
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_nykws"]
 points = PackedVector3Array(-0.11671412, -0.037266873, -0.070054695, -0.11671412, 0.037266873, -0.070054695, 0.11671412, -0.037266873, -0.070054695, -0.11671412, -0.037266873, 0.070054695, -0.11671412, 0.037266873, 0.070054695, 0.11671412, 0.037266873, -0.070054695, 0.11671412, -0.037266873, 0.070054695, 0.11671412, 0.037266873, 0.070054695)
 
-[node name="PickableObject" type="RigidBody3D" unique_id=1195133289]
+[node name="Brique" type="RigidBody3D" unique_id=1195133289]
 collision_layer = 4
 collision_mask = 196615
 freeze_mode = 1

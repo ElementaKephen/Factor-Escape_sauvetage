@@ -21,7 +21,6 @@
 [ext_resource type="Material" path="res://assets/wahooney.itch.io/blue_grid.tres" id="20_nk5cw"]
 [ext_resource type="PackedScene" uid="uid://cf56x3ae48loh" path="res://ALEXIS/Scenes/Intégrations/pressurized_pipes.tscn" id="21_nk5cw"]
 [ext_resource type="PackedScene" uid="uid://gac8ywjs84u0" path="res://ALEXIS/Scenes/Intégrations/conveyor.tscn" id="21_tdl00"]
-[ext_resource type="PackedScene" uid="uid://dy4rf7r5qwvri" path="res://ALEXIS/Scenes/Intégrations/clock.tscn" id="22_nk5cw"]
 [ext_resource type="PackedScene" uid="uid://gd5p4ifbwbsx" path="res://ALEXIS/Scenes/Intégrations/gear.tscn" id="23_uvnkc"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_uvnkc"]
@@ -313,10 +312,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.494375, 0.91870046, 3.1721
 [node name="Tuyaux " parent="V1/Gameplay" index="1" unique_id=680237776 instance=ExtResource("21_nk5cw")]
 transform = Transform3D(-3.4570297e-07, 0, 1, 0, 1, 0, -1, 0, -3.4570297e-07, 24.288034, 2.8144903, 0.733258)
 
-[node name="Horloge" parent="V1/Gameplay" index="2" unique_id=829975122 instance=ExtResource("22_nk5cw")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 30.651827, 7.7117176, -0.16075623)
-
-[node name="Gear" parent="." index="5" unique_id=635078004 instance=ExtResource("23_uvnkc")]
+[node name="Gear" parent="V1/Gameplay" index="2" unique_id=635078004 instance=ExtResource("23_uvnkc")]
 transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 23.396273, 1.5388279, 5.250235)
 
 [editable path="XROrigin3D/LeftHand/LeftHand"]
