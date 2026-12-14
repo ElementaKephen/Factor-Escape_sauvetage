@@ -1,0 +1,64 @@
+[gd_scene format=4 uid="uid://clt4nn0nnh3xo"]
+
+[ext_resource type="Script" uid="uid://bfrlpbsqg5lqr" path="res://addons/godot-xr-tools/objects/pickable.gd" id="1_cqmdx"]
+[ext_resource type="PackedScene" uid="uid://c25yxb0vt53vc" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_hand_left.tscn" id="2_8wc00"]
+[ext_resource type="PackedScene" uid="uid://ctw7nbntd5pcj" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_hand_right.tscn" id="3_nyvuj"]
+[ext_resource type="PackedScene" uid="uid://da2qgxxwwitl6" path="res://addons/godot-xr-tools/objects/highlight/highlight_ring.tscn" id="4_dcva8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_loxk1"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_js0rg"]
+_surfaces = [{
+"aabb": AABB(-0.11671412, -0.037266873, -0.070054695, 0.23342824, 0.074533746, 0.14010939),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAACAAEAAwACAAQABQABAAAAAwAFAAAABQAGAAEABAABAAYAAwAHAAUAAwAEAAcABwAGAAUABwAEAAYA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD/////AAAAAAAA//8AAAAAAAAAAAAAAAD//wAAAAD//wAAAAAAAP///////wAA//8AAP//AAD/////AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_yu73b"]
+resource_name = "brique boulonnée_Cube_002"
+_surfaces = [{
+"aabb": AABB(-0.11671412, -0.037266873, -0.070054695, 0.23342824, 0.074533746, 0.14010939),
+"attribute_data": PackedByteArray("M5weBgjOHgYIzstjM5zLYwsAcXALAJs+HZybPh2ccXDz/8tjHs7LYx7OHgbz/x4GHZwezh2c8/8LAPP/CwAezjOc8/8znOFj4PnhY+D58/8LAHFwHZxxcB2cHs4LAB7O"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
+"material": SubResource("StandardMaterial3D_loxk1"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAD/////VNUAAAAA//9U1QAAAAAAAFTVAAD//wAAVNUAAP//AAD//wAAAAAAAP////8AAAAA////////AAD///////8AAFTV//8AAAAAVNX//wAA//9U1f///////1TV////////AID//wAA//8AgAAAAAD//wCAAAD/////AID//wAAAABU1QAAAAAAAFTVAAAAAP//VNX//wAA//9U1QAA//8AAP+//////wAA/7//////////vwAA//////+/VFWqqlRVqqpVVaqqVVWqqv///3////9/////f////3+qKqoqqiqqKqoqqiqqKqoq/3////9/////f////3///6oqVNWqKlTVqipU1aoqVNX///9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_js0rg")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_nykws"]
+points = PackedVector3Array(-0.11671412, -0.037266873, -0.070054695, -0.11671412, 0.037266873, -0.070054695, 0.11671412, -0.037266873, -0.070054695, -0.11671412, -0.037266873, 0.070054695, -0.11671412, 0.037266873, 0.070054695, 0.11671412, 0.037266873, -0.070054695, 0.11671412, -0.037266873, 0.070054695, 0.11671412, 0.037266873, 0.070054695)
+
+[node name="PickableObject" type="RigidBody3D" unique_id=1195133289]
+collision_layer = 4
+collision_mask = 196615
+freeze_mode = 1
+script = ExtResource("1_cqmdx")
+
+[node name="brique" type="MeshInstance3D" parent="." unique_id=1380153321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00091421604, 0, 0)
+mesh = SubResource("ArrayMesh_yu73b")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1514622216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00091421604, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_nykws")
+
+[node name="GrabPointHandLeft" parent="." unique_id=1337807793 instance=ExtResource("2_8wc00")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11608029, 0.053385578, -0.11149668)
+
+[node name="GrabPointHandRight" parent="." unique_id=1507327248 instance=ExtResource("3_nyvuj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.109729186, 0.047982156, -0.11348599)
+
+[node name="HighlightRing" parent="." unique_id=1668205019 instance=ExtResource("4_dcva8")]
