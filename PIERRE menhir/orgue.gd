@@ -1,58 +1,59 @@
 extends Node3D
 
 const GROUPE_MAIN := "main_joueur"
-var MELODIESECRET: Array[int] = [0,3,2,0,0]
-var MELODIE_EN_COURS: Array[int] = []
-var CurrentCodeSize: int = 0
+var MELODIE_SECRETE: Array[int] = [0, 3, 2, 0, 0]
+var melodie_en_cours: Array[int] = []
 
-@onready var cubes: Array[Area3D] = [
-	get_node("Cube1"), get_node("Cube2"), get_node("Cube3"), get_node("Cube4")
+@onready var pedals: Array[Area3D] = [
+	$PedalPivot/Pedal1,
+	$PedalPivot/Pedal2,
+	$PedalPivot/Pedal3,
+	$PedalPivot/Pedal4
 ]
 
-#  Attribution des cubes dans la liste pour func _on_cube_touche
-func _ready() -> void:
-	for i in cubes.size():
-		cubes[i].area_entered.connect(_on_cube_touche.bind(i))
+@onready var sons: Array[AudioStreamPlayer3D] = [
+	$Son1,
+	$Son2,
+	$Son3,
+	$Son4
+]
 
-func _on_cube_touche(autre: Node3D, i):
-	if not autre.is_in_group(GROUPE_MAIN):
+func _ready() -> void:
+	for i in pedals.size():
+		if pedals[i]:
+			# Détecte aussi bien les Area3D que les corps physiques des mains VR
+			pedals[i].area_entered.connect(_on_pedal_touche.bind(i))
+			pedals[i].body_entered.connect(_on_pedal_touche.bind(i))
+
+func _on_pedal_touche(autre: Node3D, index: int) -> void:
+	# Vérifie si le nœud ou l'un de ses parents appartient au groupe de la main
+	if not _est_une_main_joueur(autre):
 		return
-	if i == 0:
-		MELODIE_EN_COURS += [i]
-		CurrentCodeSize += 1
-		$Son1.play()
-		print(MELODIE_EN_COURS)
-	elif i == 1:
-		MELODIE_EN_COURS += [i]
-		CurrentCodeSize += 1
-		$Son2.play()
-		print(MELODIE_EN_COURS)
-	elif i == 2:
-		MELODIE_EN_COURS += [i]
-		CurrentCodeSize += 1
-		$Son3.play()
-		print(MELODIE_EN_COURS)
-	elif i == 3:
-		MELODIE_EN_COURS += [i]
-		CurrentCodeSize += 1
-		$Son4.play()
-		print(MELODIE_EN_COURS)
+
+	# Ajoute la note et joue le son correspondant
+	melodie_en_cours.append(index)
+	if index < sons.size() and sons[index]:
+		sons[index].play()
 		
-	if CurrentCodeSize == 5:
-		if MELODIE_EN_COURS == MELODIESECRET:
-			print("Rococo")
-			MELODIE_EN_COURS = []
-			CurrentCodeSize = 0
+	print("Mélodie actuelle : ", melodie_en_cours)
+
+	# Vérifie la séquence une fois 5 notes jouées
+	if melodie_en_cours.size() == MELODIE_SECRETE.size():
+		if melodie_en_cours == MELODIE_SECRETE:
+			print("Rococo !")
 		else:
 			print("pasrococo")
-			MELODIE_EN_COURS = []
-			CurrentCodeSize = 0
-	else: 
-		print("test")
-		print(CurrentCodeSize)
+		
+		# Réinitialise pour le prochain essai
+		melodie_en_cours.clear()
+	else:
+		print("Notes jouées : ", melodie_en_cours.size(), " / ", MELODIE_SECRETE.size())
 
-
-	
-	
-	
-	
+# Remonte les parents pour trouver le groupe même si c'est un sous-objet de la main XR qui touche
+func _est_une_main_joueur(node: Node) -> bool:
+	var current = node
+	while current:
+		if current.is_in_group(GROUPE_MAIN):
+			return true
+		current = current.get_parent()
+	return false
