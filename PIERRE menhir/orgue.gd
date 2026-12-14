@@ -40,14 +40,13 @@ func _process(delta: float) -> void:
 			pivots_pedales[i].rotation_degrees = pivots_pedales[i].rotation_degrees.lerp(cible, delta * smooth_speed)
 
 func _on_zone_entree(autre: Node3D, index: int) -> void:
-	if not _est_une_main_vr(autre):
-		return
-	
-	# Évite de rejouer le son en boucle tant que la main reste dedans
+	print("Touché par : ", autre.name) # Affiche ce qui touche la pédale
 	if pedales_enfoncees[index]:
 		return
 
 	pedales_enfoncees[index] = true
+	# ... la suite de votre fonction ne change pas ...
+
 	
 	# 1. Jouer le son
 	if index < sons.size() and sons[index]:
@@ -65,9 +64,8 @@ func _on_zone_entree(autre: Node3D, index: int) -> void:
 		melodie_en_cours.clear()
 
 func _on_zone_sortie(autre: Node3D, index: int) -> void:
-	if _est_une_main_vr(autre):
 		pedales_enfoncees[index] = false
-
+		
 # Détecte automatiquement les mains VR sans avoir besoin de groupe
 func _est_une_main_vr(node: Node) -> bool:
 	var current = node

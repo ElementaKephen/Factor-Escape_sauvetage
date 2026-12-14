@@ -321,7 +321,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.4662097)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
 far = 300.0
 
-[node name="LeftHand" type="XRController3D" parent="XROrigin3D" unique_id=249235149 groups=["main_joueur"]]
+[node name="LeftHand" type="XRController3D" parent="XROrigin3D" unique_id=249235149]
 transform = Transform3D(1, 0, 0, 0, 0.707107, -0.707107, 0, 0.707107, 0.707107, -0.5, 1, -0.5)
 tracker = &"left_hand"
 pose = &"grip"
@@ -440,7 +440,7 @@ ranged_enable = false
 [node name="ControlPadLocationLeft" parent="XROrigin3D/LeftHand" unique_id=2107509656 instance=ExtResource("7_p1dsf")]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
 
-[node name="RightHand" type="XRController3D" parent="XROrigin3D" unique_id=1383136657 groups=["main_joueur"]]
+[node name="RightHand" type="XRController3D" parent="XROrigin3D" unique_id=1383136657]
 transform = Transform3D(1, 0, 0, 0, 0.707107, -0.707107, 0, 0.707107, 0.707107, 0.5, 1, -0.5)
 tracker = &"right_hand"
 pose = &"grip"
@@ -565,7 +565,7 @@ transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70
 [node name="ControlPad" parent="XROrigin3D" unique_id=1438592430 instance=ExtResource("12_gejx5")]
 
 [node name="HolodeckMap" parent="." unique_id=135436366 instance=ExtResource("13_i1pm8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.016743898, 0.019735098, -0.038992286)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029454947, 0.054757833, -0.06965554)
 
 [node name="Interactables" parent="." unique_id=781023479 instance=ExtResource("15_gmk6w")]
 transform = Transform3D(0.7605533, 0, -0.64927554, 0, 1, 0, 0.64927554, 0, 0.7605533, 1.0987735, 0.099096775, -0.54028416)
