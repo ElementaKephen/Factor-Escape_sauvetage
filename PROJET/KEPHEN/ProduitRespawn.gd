@@ -1,5 +1,5 @@
 extends StaticBody3D
-@onready var produit = get_node("Ball1")
+@onready var produit = get_node("PickableObject")
 @onready var spawn = get_node("Pickable Spawnpoint")
 var counter = 0
 # Called when the node enters the scene tree for the first time.

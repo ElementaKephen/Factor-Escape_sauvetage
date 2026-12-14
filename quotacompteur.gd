@@ -4,6 +4,7 @@ var counter = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	counter = 0
 	counter_text.text = str(counter)
 
 
