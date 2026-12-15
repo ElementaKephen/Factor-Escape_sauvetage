@@ -1,26 +1,26 @@
 [gd_scene format=4 uid="uid://dy4rf7r5qwvri"]
 
 [ext_resource type="Script" uid="uid://bsh5ful8jpv8o" path="res://ALEXIS/Scenes/Intégrations/clock.gd" id="1_5hhh0"]
-[ext_resource type="Texture2D" uid="uid://b0g46k5uqffbo" path="res://assets/meshes/clock/textures/Horloge_final_Horloge_BaseColor_ACES - ACEScg.1001-Horloge_Alpha_Utility - Raw.png" id="2_o3egl"]
-[ext_resource type="Texture2D" uid="uid://b4s8ti8c5qf8t" path="res://assets/meshes/clock/textures/Horloge_final_Horloge_Emission_ACES - ACEScg.png" id="3_appuy"]
-[ext_resource type="Texture2D" uid="uid://b3qb2rs0dckts" path="res://assets/meshes/clock/textures/Horloge_final_Horloge_Metallic_Utility - Raw.1001-Horloge_Roughness_Utility - Raw.png" id="4_nu7gy"]
-[ext_resource type="Texture2D" uid="uid://cja52q4tkg6ff" path="res://assets/meshes/clock/textures/Horloge_final_Horloge_Normal_Utility - Raw.png" id="5_10w5s"]
-[ext_resource type="Texture2D" uid="uid://boi00vj8grt55" path="res://assets/meshes/clock/textures/Horloge_final_ORNEMENT02_BaseColor_ACES - ACEScg.1001-ORNEMENT02_Alpha_Utility - Raw.png" id="6_7ddq7"]
-[ext_resource type="Texture2D" uid="uid://dqtl5725myl35" path="res://assets/meshes/clock/textures/Horloge_final_ORNEMENT02_Emission_ACES - ACEScg.png" id="7_c74vf"]
-[ext_resource type="Texture2D" uid="uid://beq2usm0nkrpk" path="res://assets/meshes/clock/textures/Horloge_final_ORNEMENT02_Metallic_Utility - Raw.1001-ORNEMENT02_Roughness_Utility - Raw.png" id="8_c1lpi"]
-[ext_resource type="Texture2D" uid="uid://kp4h1ex8wr26" path="res://assets/meshes/clock/textures/Horloge_final_ORNEMENT02_Normal_Utility - Raw.png" id="9_vcwis"]
-[ext_resource type="Texture2D" uid="uid://b4mpgkp33h4ft" path="res://assets/meshes/clock/textures/Horloge_final_Ornement_BaseColor_ACES - ACEScg.1001-Ornement_Alpha_Utility - Raw.png" id="10_0335k"]
-[ext_resource type="Texture2D" uid="uid://bnuijc4tlw0ca" path="res://assets/meshes/clock/textures/Horloge_final_Ornement_Emission_ACES - ACEScg.png" id="11_m7rw6"]
-[ext_resource type="Texture2D" uid="uid://c00kmcje3qds" path="res://assets/meshes/clock/textures/Horloge_final_Ornement_Metallic_Utility - Raw.1001-Ornement_Roughness_Utility - Raw.png" id="12_85j36"]
-[ext_resource type="Texture2D" uid="uid://bh6dpjf5gokft" path="res://assets/meshes/clock/textures/Horloge_final_Ornement_Normal_Utility - Raw.png" id="13_fyawl"]
-[ext_resource type="Texture2D" uid="uid://d1n73t24xk5u" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille_BaseColor_ACES - ACEScg.1001-Aiguille_Alpha_Utility - Raw.png" id="14_b0eyd"]
-[ext_resource type="Texture2D" uid="uid://b31b206pbavha" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille_Emission_ACES - ACEScg.png" id="15_np3ny"]
-[ext_resource type="Texture2D" uid="uid://dvecyq65iltst" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille_Metallic_Utility - Raw.1001-Aiguille_Roughness_Utility - Raw.png" id="16_623de"]
-[ext_resource type="Texture2D" uid="uid://cytpnwylu7l23" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille_Normal_Utility - Raw.png" id="17_u8s6g"]
-[ext_resource type="Texture2D" uid="uid://c32h7cskll6h5" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille.001_BaseColor_ACES - ACEScg.1001-Aiguille.001_Alpha_Utility - Raw.png" id="18_1h6hf"]
-[ext_resource type="Texture2D" uid="uid://vjwdemiqsrty" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille.001_Emission_ACES - ACEScg.png" id="19_c1ep2"]
-[ext_resource type="Texture2D" uid="uid://cfr3airffsmvy" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille.001_Metallic_Utility - Raw.1001-Aiguille.001_Roughness_Utility - Raw.png" id="20_p7fw4"]
-[ext_resource type="Texture2D" uid="uid://c7ivy4s5pdm5i" path="res://assets/meshes/clock/textures/Horloge_final_Aiguille.001_Normal_Utility - Raw.png" id="21_u43w5"]
+[ext_resource type="Texture2D" uid="uid://dt37byou1s807" path="res://assets/meshes/clock/Horloge_final_Horloge_BaseColor_ACES - ACEScg.1001-Horloge_Alpha_Utility - Raw.png" id="2_o3egl"]
+[ext_resource type="Texture2D" uid="uid://clfsopbbdsl4y" path="res://assets/meshes/clock/Horloge_final_Horloge_Emission_ACES - ACEScg.png" id="3_appuy"]
+[ext_resource type="Texture2D" uid="uid://bamkhc635r6g4" path="res://assets/meshes/clock/Horloge_final_Horloge_Metallic_Utility - Raw.1001-Horloge_Roughness_Utility - Raw.png" id="4_nu7gy"]
+[ext_resource type="Texture2D" uid="uid://1w1lcew0md1p" path="res://assets/meshes/clock/Horloge_final_Horloge_Normal_Utility - Raw.png" id="5_10w5s"]
+[ext_resource type="Texture2D" uid="uid://dabtp5wpcjdmo" path="res://assets/meshes/clock/Horloge_final_ORNEMENT02_BaseColor_ACES - ACEScg.1001-ORNEMENT02_Alpha_Utility - Raw.png" id="6_7ddq7"]
+[ext_resource type="Texture2D" uid="uid://m01b3cinec6d" path="res://assets/meshes/clock/Horloge_final_ORNEMENT02_Emission_ACES - ACEScg.png" id="7_c74vf"]
+[ext_resource type="Texture2D" uid="uid://dc6a6nfv8tswl" path="res://assets/meshes/clock/Horloge_final_ORNEMENT02_Metallic_Utility - Raw.1001-ORNEMENT02_Roughness_Utility - Raw.png" id="8_c1lpi"]
+[ext_resource type="Texture2D" uid="uid://cysg0u4thhowu" path="res://assets/meshes/clock/Horloge_final_ORNEMENT02_Normal_Utility - Raw.png" id="9_vcwis"]
+[ext_resource type="Texture2D" uid="uid://dhlm8npxfwbgl" path="res://assets/meshes/clock/Horloge_final_Ornement_BaseColor_ACES - ACEScg.1001-Ornement_Alpha_Utility - Raw.png" id="10_0335k"]
+[ext_resource type="Texture2D" uid="uid://bhmsxgbhh0m4u" path="res://assets/meshes/clock/Horloge_final_Ornement_Emission_ACES - ACEScg.png" id="11_m7rw6"]
+[ext_resource type="Texture2D" uid="uid://djv2f5tbymquj" path="res://assets/meshes/clock/Horloge_final_Ornement_Metallic_Utility - Raw.1001-Ornement_Roughness_Utility - Raw.png" id="12_85j36"]
+[ext_resource type="Texture2D" uid="uid://blck55k1fiyag" path="res://assets/meshes/clock/Horloge_final_Ornement_Normal_Utility - Raw.png" id="13_fyawl"]
+[ext_resource type="Texture2D" uid="uid://dlvf3n2df0d2m" path="res://assets/meshes/clock/Horloge_final_Aiguille_BaseColor_ACES - ACEScg.1001-Aiguille_Alpha_Utility - Raw.png" id="14_b0eyd"]
+[ext_resource type="Texture2D" uid="uid://tyd2judw4k7u" path="res://assets/meshes/clock/Horloge_final_Aiguille_Emission_ACES - ACEScg.png" id="15_np3ny"]
+[ext_resource type="Texture2D" uid="uid://bbub05kan3k7u" path="res://assets/meshes/clock/Horloge_final_Aiguille_Metallic_Utility - Raw.1001-Aiguille_Roughness_Utility - Raw.png" id="16_623de"]
+[ext_resource type="Texture2D" uid="uid://cho6vl2d2tjs4" path="res://assets/meshes/clock/Horloge_final_Aiguille_Normal_Utility - Raw.png" id="17_u8s6g"]
+[ext_resource type="Texture2D" uid="uid://boad30kyd50vj" path="res://assets/meshes/clock/Horloge_final_Aiguille.001_BaseColor_ACES - ACEScg.1001-Aiguille.001_Alpha_Utility - Raw.png" id="18_1h6hf"]
+[ext_resource type="Texture2D" uid="uid://brdre2idg1uof" path="res://assets/meshes/clock/Horloge_final_Aiguille.001_Emission_ACES - ACEScg.png" id="19_c1ep2"]
+[ext_resource type="Texture2D" uid="uid://cvfl3p43jmj72" path="res://assets/meshes/clock/Horloge_final_Aiguille.001_Metallic_Utility - Raw.1001-Aiguille.001_Roughness_Utility - Raw.png" id="20_p7fw4"]
+[ext_resource type="Texture2D" uid="uid://der0hjsonyna6" path="res://assets/meshes/clock/Horloge_final_Aiguille.001_Normal_Utility - Raw.png" id="21_u43w5"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3kocb"]
 resource_name = "Aiguillages"
@@ -448,49 +448,49 @@ script = ExtResource("1_5hhh0")
 
 [node name="Clock_Body" type="Node3D" parent="." unique_id=26857396]
 
-[node name="Cube_004" type="MeshInstance3D" parent="Clock_Body" unique_id=1019106014]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16181147, 0, -5.1617622e-05)
+[node name="Cube_004" type="MeshInstance3D" parent="Clock_Body" unique_id=2066591794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16267216, 0, 0.012146711)
 mesh = SubResource("ArrayMesh_7nj1p")
 skeleton = NodePath("")
 
-[node name="Cylinder_003" type="MeshInstance3D" parent="Clock_Body" unique_id=46630940]
-transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -0.020710707, 0, -5.0663948e-05)
+[node name="Cylinder_003" type="MeshInstance3D" parent="Clock_Body" unique_id=1366796445]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -0.019850016, 0, 0.012147665)
 mesh = SubResource("ArrayMesh_emjhu")
 skeleton = NodePath("")
 
-[node name="Cube_005" type="MeshInstance3D" parent="Clock_Body" unique_id=67631612]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16181147, 0, -5.1617622e-05)
+[node name="Cube_005" type="MeshInstance3D" parent="Clock_Body" unique_id=1612595360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16267216, 0, 0.012146711)
 mesh = SubResource("ArrayMesh_v53q6")
 skeleton = NodePath("")
 
-[node name="Plane_003" type="MeshInstance3D" parent="Clock_Body" unique_id=1985928890]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12666273, 0, -5.1617622e-05)
+[node name="Plane_003" type="MeshInstance3D" parent="Clock_Body" unique_id=1899215177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12752342, 0, 0.012146711)
 mesh = SubResource("ArrayMesh_maqss")
 skeleton = NodePath("")
 
-[node name="Cylinder_005" type="MeshInstance3D" parent="Clock_Body" unique_id=2114620222]
-transform = Transform3D(0, 1.0158947, 0, -1.0158947, 0, 0, 0, 0, 1.0158947, -0.06290126, 0, -5.1617622e-05)
+[node name="Cylinder_005" type="MeshInstance3D" parent="Clock_Body" unique_id=1022311545]
+transform = Transform3D(0, 1.0158947, 0, -1.0158947, 0, 0, 0, 0, 1.0158947, -0.062040567, 0, 0.012146711)
 mesh = SubResource("ArrayMesh_412p8")
 skeleton = NodePath("")
 
-[node name="Cylinder_004" type="MeshInstance3D" parent="Clock_Body" unique_id=667908549]
-transform = Transform3D(0.6592768, 0, 0, 0, 0.659277, 0, 0, 0, 0.6592768, 0.12001681, 0, -5.1617622e-05)
+[node name="Cylinder_004" type="MeshInstance3D" parent="Clock_Body" unique_id=1288409399]
+transform = Transform3D(0.6592768, 0, 0, 0, 0.659277, 0, 0, 0, 0.6592768, 0.120877504, 0, 0.012146711)
 mesh = SubResource("ArrayMesh_evmsn")
 skeleton = NodePath("")
 
 [node name="Needles" type="Node3D" parent="." unique_id=180211467]
 
-[node name="PIVOT" type="MeshInstance3D" parent="Needles" unique_id=1327151777]
-transform = Transform3D(0.33331242, 0, 0, 0, 0.33331242, 0, 0, 0, 0.33331242, 0.12838387, 0.0069497274, -5.042553e-05)
+[node name="PIVOT" type="MeshInstance3D" parent="Needles" unique_id=1280587701]
+transform = Transform3D(0.33331242, 0, 0, 0, 0.33331242, 0, 0, 0, 0.33331242, 0.12924457, 0.0069497274, 0.012147903)
 mesh = SubResource("ArrayMesh_s5c8s")
 skeleton = NodePath("")
 
-[node name="Needle_hour" type="MeshInstance3D" parent="Needles/PIVOT" unique_id=823098236]
-transform = Transform3D(0.9999999, 0, 0, 0, -0.8660251, 0.49999994, 0, -0.49999994, -0.8660251, 0, 0, 0)
+[node name="Needle_hour" type="MeshInstance3D" parent="Needles/PIVOT" unique_id=217316610]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0)
 mesh = SubResource("ArrayMesh_upmcb")
 skeleton = NodePath("")
 
-[node name="Needle_minutes" type="MeshInstance3D" parent="Needles/PIVOT" unique_id=1653665780]
-transform = Transform3D(0.799013, 0, 0, 0, -1.3411886e-07, -0.79901296, 0, 0.79901296, -1.3411886e-07, 0, 1.7881393e-07, 0)
+[node name="Needle_minutes" type="MeshInstance3D" parent="Needles/PIVOT" unique_id=156880413]
+transform = Transform3D(0.799013, 0, 0, 0, 0.799013, 0, 0, 0, 0.799013, 0, 1.7881393e-07, 0)
 mesh = SubResource("ArrayMesh_cxy4p")
 skeleton = NodePath("")

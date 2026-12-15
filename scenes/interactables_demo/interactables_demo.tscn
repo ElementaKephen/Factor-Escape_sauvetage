@@ -32,10 +32,10 @@
 [ext_resource type="Material" path="res://assets/wahooney.itch.io/blue_grid.tres" id="33_8a2me"]
 [ext_resource type="PackedScene" uid="uid://dy4rf7r5qwvri" path="res://ALEXIS/Scenes/Intégrations/clock.tscn" id="34_c4xim"]
 [ext_resource type="PackedScene" uid="uid://cf56x3ae48loh" path="res://ALEXIS/Scenes/Intégrations/pressurized_pipes.tscn" id="34_moq43"]
-[ext_resource type="PackedScene" uid="uid://xpxn0xtfa5ku" path="res://ALEXIS/Scenes/Intégrations/workbench.tscn" id="35_8a2me"]
+[ext_resource type="PackedScene" path="res://ALEXIS/Scenes/Intégrations/workbench.tscn" id="35_8a2me"]
 [ext_resource type="PackedScene" uid="uid://gd5p4ifbwbsx" path="res://ALEXIS/Scenes/Intégrations/gear.tscn" id="35_exmss"]
 [ext_resource type="PackedScene" uid="uid://dubwqf787hicr" path="res://scenes/test_scene/objects/wrench/wrench.tscn" id="35_moq43"]
-[ext_resource type="PackedScene" uid="uid://bxsxvsrr83xo7" path="res://ALEXIS/Scenes/Intégrations/little_workbench.tscn" id="36_moq43"]
+[ext_resource type="PackedScene" path="res://ALEXIS/Scenes/Intégrations/little_workbench.tscn" id="36_moq43"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8a2me"]
 animation = &"Grip"
@@ -138,7 +138,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_L" parent="XROrigin3D/LeftHand/LeftPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, -0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=529495094]
+[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=929539762]
 bones/1/rotation = Quaternion(0.323537, -2.5658142e-05, -0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, -0.04151748, -0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, 0.02097099, 0.010327632, 0.9986392)
@@ -256,7 +256,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_R" parent="XROrigin3D/RightHand/RightPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=1338274087]
+[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=1663564654]
 bones/1/rotation = Quaternion(0.323537, 2.5658142e-05, 0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, 0.04151748, 0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, -0.020970985, -0.010327632, 0.9986392)
