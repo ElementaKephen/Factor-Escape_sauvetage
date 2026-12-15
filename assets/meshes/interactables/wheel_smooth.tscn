@@ -1,12 +1,13 @@
 [gd_scene format=3 uid="uid://d2td5hwh2oluy"]
 
 [ext_resource type="Material" path="res://assets/wahooney.itch.io/brown_grid_triplanar.tres" id="1"]
-[ext_resource type="Script" uid="uid://8q0edvr32hfl" path="res://assets/meshes/interactables/wheel_smooth.gd" id="1_0a3mt"]
 [ext_resource type="Script" uid="uid://c8gx2wc7hsxf5" path="res://addons/godot-xr-tools/interactables/interactable_hinge.gd" id="2"]
 [ext_resource type="Script" uid="uid://dlojnwxo25bky" path="res://addons/godot-xr-tools/interactables/interactable_handle.gd" id="3"]
 [ext_resource type="PackedScene" uid="uid://dc5t2qgmhb2nf" path="res://addons/godot-xr-tools/objects/hand_pose_area.tscn" id="4_2vgo6"]
 [ext_resource type="Resource" uid="uid://bd1dxftyxdgup" path="res://assets/meshes/interactables/pose_grab_wheel_left.tres" id="5_gt8jj"]
 [ext_resource type="Resource" uid="uid://dsiujx4dllwvd" path="res://assets/meshes/interactables/pose_grab_wheel_right.tres" id="6_ss5gc"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0a3mt"]
 
 [sub_resource type="CylinderShape3D" id="1"]
 height = 0.02
@@ -27,10 +28,8 @@ height = 0.04
 radius = 0.22
 
 [node name="WheelSmooth" type="Node3D" unique_id=1267085419]
-script = ExtResource("1_0a3mt")
 
 [node name="HingeOrigin" type="Node3D" parent="." unique_id=1289473155]
-transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
 
 [node name="InteractableHinge" type="Node3D" parent="HingeOrigin" unique_id=29204775]
 script = ExtResource("2")
@@ -38,13 +37,14 @@ hinge_limit_min = -360.0
 hinge_limit_max = 360.0
 
 [node name="WheelBody" type="StaticBody3D" parent="HingeOrigin/InteractableHinge" unique_id=1297308798]
+physics_material_override = SubResource("PhysicsMaterial_0a3mt")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HingeOrigin/InteractableHinge/WheelBody" unique_id=1087935206]
-transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("1")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="HingeOrigin/InteractableHinge/WheelBody" unique_id=1771782201]
-transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
 mesh = SubResource("2")
 surface_material_override/0 = ExtResource("1")
 
@@ -62,7 +62,7 @@ picked_up_layer = 16777215
 shape = SubResource("3")
 
 [node name="Handle2" type="Node3D" parent="HingeOrigin/InteractableHinge" unique_id=968831538]
-transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0.141, -0.141)
+transform = Transform3D(1, 0, 0, 0, 0.70710695, 0.70710695, 0, -0.70710695, 0.70710695, 0, 0.141, -0.141)
 
 [node name="InteractableHandle" type="RigidBody3D" parent="HingeOrigin/InteractableHinge/Handle2" unique_id=1149774783]
 collision_layer = 262144
@@ -74,7 +74,7 @@ script = ExtResource("3")
 shape = SubResource("3")
 
 [node name="Handle3" type="Node3D" parent="HingeOrigin/InteractableHinge" unique_id=1733381129]
-transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, -0.2)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, -0.2)
 
 [node name="InteractableHandle" type="RigidBody3D" parent="HingeOrigin/InteractableHinge/Handle3" unique_id=830330598]
 collision_layer = 262144
@@ -87,7 +87,7 @@ picked_up_layer = 0
 shape = SubResource("3")
 
 [node name="Handle4" type="Node3D" parent="HingeOrigin/InteractableHinge" unique_id=393271758]
-transform = Transform3D(1, 0, 0, 0, -0.707107, 0.707107, 0, -0.707107, -0.707107, 0, -0.141, -0.141)
+transform = Transform3D(1, 0, 0, 0, -0.70710695, 0.70710695, 0, -0.70710695, -0.70710695, 0, -0.141, -0.141)
 
 [node name="InteractableHandle" type="RigidBody3D" parent="HingeOrigin/InteractableHinge/Handle4" unique_id=1240448294]
 collision_layer = 262144
@@ -100,7 +100,7 @@ picked_up_layer = 0
 shape = SubResource("3")
 
 [node name="Handle5" type="Node3D" parent="HingeOrigin/InteractableHinge" unique_id=464400668]
-transform = Transform3D(1, 0, 0, 0, -1, -8.74228e-08, 0, 8.74228e-08, -1, 0, -0.2, 0)
+transform = Transform3D(1, 0, 0, 0, -1, -1.509958e-07, 0, 1.509958e-07, -1, 0, -0.2, 0)
 
 [node name="InteractableHandle" type="RigidBody3D" parent="HingeOrigin/InteractableHinge/Handle5" unique_id=1554753047]
 collision_layer = 262144
@@ -113,7 +113,7 @@ picked_up_layer = 0
 shape = SubResource("3")
 
 [node name="Handle6" type="Node3D" parent="HingeOrigin/InteractableHinge" unique_id=1828962840]
-transform = Transform3D(1, 0, 0, 0, -0.707107, -0.707107, 0, 0.707107, -0.707107, 0, -0.141, 0.141)
+transform = Transform3D(1, 0, 0, 0, -0.70710695, -0.70710695, 0, 0.70710695, -0.70710695, 0, -0.141, 0.141)
 
 [node name="InteractableHandle" type="RigidBody3D" parent="HingeOrigin/InteractableHinge/Handle6" unique_id=1661269691]
 collision_layer = 262144
@@ -126,7 +126,7 @@ picked_up_layer = 0
 shape = SubResource("3")
 
 [node name="Handle7" type="Node3D" parent="HingeOrigin/InteractableHinge" unique_id=532905885]
-transform = Transform3D(1, 0, 0, 0, 1.19249e-08, -1, 0, 1, 1.19249e-08, 0, 0, 0.2)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.2)
 
 [node name="InteractableHandle" type="RigidBody3D" parent="HingeOrigin/InteractableHinge/Handle7" unique_id=613224842]
 collision_layer = 262144
@@ -139,7 +139,7 @@ picked_up_layer = 0
 shape = SubResource("3")
 
 [node name="Handle8" type="Node3D" parent="HingeOrigin/InteractableHinge" unique_id=1303240606]
-transform = Transform3D(1, 0, 0, 0, 0.707107, -0.707107, 0, 0.707107, 0.707107, 0, 0.141, 0.141)
+transform = Transform3D(1, 0, 0, 0, 0.70710695, -0.70710695, 0, 0.70710695, 0.70710695, 0, 0.141, 0.141)
 
 [node name="InteractableHandle" type="RigidBody3D" parent="HingeOrigin/InteractableHinge/Handle8" unique_id=1323532714]
 collision_layer = 262144
@@ -151,10 +151,13 @@ picked_up_layer = 0
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HingeOrigin/InteractableHinge/Handle8/InteractableHandle" unique_id=1837080692]
 shape = SubResource("3")
 
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="HingeOrigin/InteractableHinge" unique_id=1197378178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3470236, 0.8198004, 0)
+
 [node name="HandPoseArea" parent="HingeOrigin" unique_id=592456172 instance=ExtResource("4_2vgo6")]
 left_pose = ExtResource("5_gt8jj")
 right_pose = ExtResource("6_ss5gc")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HingeOrigin/HandPoseArea" unique_id=145887022]
-transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("CylinderShape3D_3cy60")

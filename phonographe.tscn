@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c4txjvnd080i8"]
+
+[ext_resource type="PackedScene" uid="uid://bf1ljbbr7jvdm" path="res://assets/meshes/phonographe/phonographe.glb" id="1_a7xdx"]
+
+[node name="phonographe" unique_id=1750679337 instance=ExtResource("1_a7xdx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.005709052)

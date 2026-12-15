@@ -45,6 +45,10 @@ signal hinge_moved(angle)
 @onready var _hinge_position_rad : float = deg_to_rad(hinge_position)
 @onready var _default_position_rad : float = deg_to_rad(default_position)
 
+# Variables ajoutées pour la gestion de l'audio
+@onready var _audio_player: AudioStreamPlayer3D = get_node_or_null("AudioStreamPlayer3D")
+var _limite_atteinte: bool = false
+
 
 # Add support for is_xr_class on XRTools classes
 func is_xr_class(xr_name:  String) -> bool:
@@ -97,8 +101,24 @@ func move_hinge(pos: float) -> void:
 	_hinge_position_rad = pos
 	hinge_position = rad_to_deg(pos)
 
+	# Vérification audio (uniquement en jeu, pas dans l'éditeur)
+	if not Engine.is_editor_hint():
+		_verifier_declenchement_audio(hinge_position)
+
 	# Emit the moved signal
 	emit_signal("hinge_moved", hinge_position)
+
+
+# Fonction dédiée au déclenchement du son sans perturber le reste du script
+func _verifier_declenchement_audio(angle: float) -> void:
+	# Déclenche le son quand l'angle approche la limite max (ex: 44° pour 45°)
+	if angle >= (hinge_limit_max - 1.0) and not _limite_atteinte:
+		if _audio_player and not _audio_player.playing:
+			_audio_player.play()
+		_limite_atteinte = true
+	# Réarme le déclencheur une fois revenu vers le centre ou l'autre côté
+	elif angle <= 0.0:
+		_limite_atteinte = false
 
 
 # Handle release of hinge

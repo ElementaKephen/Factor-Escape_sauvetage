@@ -335,7 +335,7 @@ transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70
 [node name="ControlPad" parent="XROrigin3D" unique_id=1438592430 instance=ExtResource("12_gejx5")]
 
 [node name="HolodeckMap" parent="." unique_id=135436366 instance=ExtResource("13_i1pm8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003440261, 0.04313588, -0.13879645)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.016597152, 0.06774163, -0.13836062)
 
 [node name="Interactables" parent="." unique_id=781023479 instance=ExtResource("15_gmk6w")]
 transform = Transform3D(0.7605533, 0, -0.64927554, 0, 1, 0, 0.64927554, 0, 0.7605533, 1.3839085, 1.1250222, -0.5434245)

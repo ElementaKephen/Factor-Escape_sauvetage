@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://d0kpanhwqpqlf"]
+
+[ext_resource type="PackedScene" uid="uid://c6gbvgam5ar67" path="res://assets/meshes/pipes/asset_Enigme_tuyaux.glb" id="1_3p6ac"]
+
+[node name="_" unique_id=90748270 instance=ExtResource("1_3p6ac")]
