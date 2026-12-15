@@ -1201,6 +1201,7 @@ transform = Transform3D(0.619, 0, 0, 0, 0.6930544, 0, 0, 0, 0.878, 0.0061445013,
 [node name="Melodie" type="AudioStreamPlayer3D" parent="WheelSmooth" unique_id=882715366]
 transform = Transform3D(1.6155088, 0, 0, 0, 1.4428883, 0, 0, 0, 1.1389521, -0.014607148, 0.57885057, -0.27755833)
 stream = ExtResource("2_fwh3n")
+area_mask = 4849664
 
 [node name="Phono_Body" type="Node3D" parent="." unique_id=784947125]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0260005, 0, 0)

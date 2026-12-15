@@ -32,19 +32,19 @@ func is_xr_class(xr_name:  String) -> bool:
 
 # Perform jump movement
 func physics_movement(_delta: float, player_body: XRToolsPlayerBody, _disabled: bool):
+	# Vérifie si la VR est active de manière sécurisée
+	var xr_active : bool = xr_start_node != null and xr_start_node.is_xr_active()
+	
 	# Skip if the player body isn't active
-	var check1 :bool= (xr_start_node.is_xr_active() and Input.mouse_mode==Input.MOUSE_MODE_CAPTURED)
+	var check1 : bool = xr_active and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED
 	if !player_body.enabled or check1:
 		return
 
-
 	if Input.is_action_just_pressed("ui_cancel"):
-		capture=!capture
+		capture = !capture
 
-	#print(Input.mouse_mode==Input.MOUSE_MODE_CAPTURED)
-
-	if Input.mouse_mode==Input.MOUSE_MODE_CAPTURED and (xr_start_node.is_xr_active() or !capture):
-		Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
-	elif (!xr_start_node.is_xr_active() and capture):
-		Input.mouse_mode=Input.MOUSE_MODE_CAPTURED
+	if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED and (xr_active or !capture):
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	elif (!xr_active and capture):
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	return

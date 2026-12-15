@@ -4,41 +4,17 @@ extends Node3D
 const MELODIE_SECRETE: Array[int] = [0, 3, 2, 0, 0]
 var melodie_en_cours: Array[int] = []
 
-# --- Configuration de l'animation ---
-@export var max_angle_deg: float = 20.0 # Angle quand la pédale est enfoncée
-@export var rotation_axis: Vector3 = Vector3.RIGHT # Axe de rotation (X)
-@export var smooth_speed: float = 15.0
 
-# --- Références à glisser-déposer dans l'inspecteur (plus d'erreur de chemin !) ---
-@export var pivots_pedales: Array[Node3D] # Glissez vos 4 pivots ici
-@export var zones_detection: Array[Area3D] # Glissez vos 4 Area3D ici
-@export var sons: Array[Node] # Glissez Son1, Son2, Son3, Son4 ici
+
 
 var rotations_initiales: Array[Vector3] = []
 var pedales_enfoncees: Array[bool] = [false, false, false, false]
 
 func _ready() -> void:
-	for i in pivots_pedales.size():
-		if pivots_pedales[i]:
-			rotations_initiales.append(pivots_pedales[i].rotation_degrees)
-		else:
-			rotations_initiales.append(Vector3.ZERO)
+	for i in range(4):
+		rotations_initiales.append(Vector3.ZERO)
 			
-	for i in zones_detection.size():
-		if zones_detection[i]:
-			zones_detection[i].area_entered.connect(_on_zone_entree.bind(i))
-			zones_detection[i].body_entered.connect(_on_zone_entree.bind(i))
-			zones_detection[i].area_exited.connect(_on_zone_sortie.bind(i))
-			zones_detection[i].body_exited.connect(_on_zone_sortie.bind(i))
-
-func _process(delta: float) -> void:
 	# Anime en douceur chaque pédale selon si elle est touchée ou relâchée
-	for i in pivots_pedales.size():
-		if pivots_pedales[i]:
-			var angle = max_angle_deg if pedales_enfoncees[i] else 0.0
-			var cible = rotations_initiales[i] + (rotation_axis * angle)
-			pivots_pedales[i].rotation_degrees = pivots_pedales[i].rotation_degrees.lerp(cible, delta * smooth_speed)
-
 func _on_zone_entree(autre: Node3D, index: int) -> void:
 	print("Touché par : ", autre.name) # Affiche ce qui touche la pédale
 	if pedales_enfoncees[index]:
@@ -48,9 +24,7 @@ func _on_zone_entree(autre: Node3D, index: int) -> void:
 	# ... la suite de votre fonction ne change pas ...
 
 	
-	# 1. Jouer le son
-	if index < sons.size() and sons[index]:
-		sons[index].play()
+
 		
 	# 2. Enregistrer la note et vérifier la mélodie
 	melodie_en_cours.append(index)
