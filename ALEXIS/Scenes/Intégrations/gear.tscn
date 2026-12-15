@@ -1,11 +1,12 @@
 [gd_scene format=4 uid="uid://gd5p4ifbwbsx"]
 
-[ext_resource type="Script" path="res://ALEXIS/Scenes/Intégrations/gear.gd" id="1_fw3c1"]
+[ext_resource type="Script" uid="uid://bdn6pksn83slk" path="res://ALEXIS/Scenes/Intégrations/gear.gd" id="1_fw3c1"]
 [ext_resource type="Texture2D" uid="uid://dr4pi816oaju1" path="res://assets/meshes/gear/engrenage_Engrenage 4_BaseColor.1001.exr-Engrenage 4_Alpha.1001.png" id="2_d25jf"]
 [ext_resource type="Texture2D" uid="uid://bcqbactxxp8ie" path="res://assets/meshes/gear/engrenage_Engrenage 4_Emission.png" id="3_ervh2"]
 [ext_resource type="Texture2D" uid="uid://6ek0xhdk567u" path="res://assets/meshes/gear/engrenage_Engrenage 4_Metallic.1001.exr-Engrenage 4_Roughness.1001.png" id="4_ykls8"]
 [ext_resource type="Texture2D" uid="uid://ddj758saf7a0v" path="res://assets/meshes/gear/engrenage_Engrenage 4_Normal.1001.png" id="5_8ns24"]
 [ext_resource type="Texture2D" uid="uid://b4nhsxbxip3ii" path="res://assets/meshes/gear/engrenage_Engrenage 8_BaseColor.1001.exr-Engrenage 8_Alpha.1001.png" id="6_0vpiy"]
+[ext_resource type="PackedScene" uid="uid://dbv1hvxufc1al" path="res://assets/meshes/interactables/push_button.tscn" id="6_5rgcq"]
 [ext_resource type="Texture2D" uid="uid://dn7wklmux86yw" path="res://assets/meshes/gear/engrenage_Engrenage 8_Emission.png" id="7_5rgcq"]
 [ext_resource type="Texture2D" uid="uid://cyebuisxyt3k0" path="res://assets/meshes/gear/engrenage_Engrenage 8_Metallic.1001.exr-Engrenage 8_Roughness.1001.png" id="8_k5uww"]
 [ext_resource type="Texture2D" uid="uid://cd8mv0ciosv6a" path="res://assets/meshes/gear/engrenage_Engrenage 8_Normal.1001.png" id="9_mvpek"]
@@ -329,12 +330,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_lfh2e")
 
-[node name="Gear" type="Node3D" unique_id=635078004 node_paths=PackedStringArray("gear_usable_01", "gear_usable_02", "gear_usable_03", "gear_usable_04")]
+[node name="Gear" type="Node3D" unique_id=635078004]
 script = ExtResource("1_fw3c1")
-gear_usable_01 = NodePath("")
-gear_usable_02 = NodePath("")
-gear_usable_03 = NodePath("")
-gear_usable_04 = NodePath("")
 
 [node name="Gears" type="Node3D" parent="." unique_id=1109789167]
 
@@ -349,10 +346,16 @@ transform = Transform3D(1.625, 0, 0, 0, -7.1031e-08, -1.625, 0, 1.625, -7.1031e-
 mesh = SubResource("ArrayMesh_dd8dc")
 skeleton = NodePath("")
 
+[node name="PushButton_01" parent="Gears/StaticBody3D/Gear_Usable_01" unique_id=106677721 instance=ExtResource("6_5rgcq")]
+transform = Transform3D(0.6153846, 0, 0, 0, 0.6153846, 0, 0, 0, 0.6153846, -1.4037695, -0.009532016, -0.18404625)
+
 [node name="Gear_Usable_02" type="MeshInstance3D" parent="Gears/StaticBody3D" unique_id=903023248]
 transform = Transform3D(0.73, 0, 0, 0, -3.1909313e-08, -0.73, 0, 0.73, -3.1909313e-08, -0.005307317, 0.16292882, 0.05413638)
 mesh = SubResource("ArrayMesh_drbqy")
 skeleton = NodePath("")
+
+[node name="PushButton_02" parent="Gears/StaticBody3D/Gear_Usable_02" unique_id=1450050052 instance=ExtResource("6_5rgcq")]
+transform = Transform3D(1.4999998, 0, 0, 0, 1.4999998, 7.1054274e-15, 0, -7.1054274e-15, 1.4999998, -0.8156394, 0.019236907, 0.029324174)
 
 [node name="Gear_Usable_03" type="MeshInstance3D" parent="Gears/StaticBody3D" unique_id=1087350899]
 transform = Transform3D(-1.19, 1.7968502e-07, -7.8542816e-15, 0, -5.2016553e-08, -1.19, -1.7968502e-07, -1.19, 5.2016553e-08, -0.601346, 0.14033216, 0.09791836)
@@ -364,10 +367,19 @@ transform = Transform3D(-8.86, -1.3378227e-06, 5.847814e-14, 1.3378227e-06, -8.8
 mesh = SubResource("ArrayMesh_k5uww")
 skeleton = NodePath("")
 
+[node name="PushButton_03" parent="Gears/StaticBody3D/Gear_Usable_03" unique_id=1800486217 instance=ExtResource("6_5rgcq")]
+transform = Transform3D(-0.8999999, 1.3589622e-07, 4.3174836e-16, -1.3589622e-07, -0.8999999, 7.868049e-08, 1.2312173e-14, 7.868049e-08, 0.8999999, -0.49968797, 0.00067993253, -0.021662697)
+
 [node name="Gear_Usable_04" type="MeshInstance3D" parent="Gears/StaticBody3D" unique_id=1905847768]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.266923, 0.36215985, 0.050081253)
 mesh = SubResource("ArrayMesh_asuxp")
 skeleton = NodePath("")
+
+[node name="PushButton_04" parent="Gears/StaticBody3D/Gear_Usable_04" unique_id=1902269020 instance=ExtResource("6_5rgcq")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 2.2832632, 0.14590439, 0.27806926)
+
+[node name="MeshInstance3D" parent="Gears/StaticBody3D/Gear_Usable_04/PushButton_04/Button" parent_id_path=PackedInt32Array(1902269020, 45501739) index="1" unique_id=805835377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.011094373)
 
 [node name="Gear_04" type="MeshInstance3D" parent="Gears/StaticBody3D" unique_id=829304486]
 transform = Transform3D(-1.15, 1.7364516e-07, -7.5902716e-15, 0, -5.0268095e-08, -1.15, -1.7364516e-07, -1.15, 5.0268095e-08, 1.0387014, 0.08510673, -0.42284265)
@@ -393,3 +405,13 @@ skeleton = NodePath("")
 transform = Transform3D(1.72, 0, 0, 0, -7.5183586e-08, -1.72, 0, 1.72, -7.5183586e-08, -0.597962, 0.1540738, -0.4711148)
 mesh = SubResource("ArrayMesh_g7hs4")
 skeleton = NodePath("")
+
+[connection signal="button_pressed" from="Gears/StaticBody3D/Gear_Usable_01/PushButton_01/InteractableAreaButton" to="." method="_GearInteraction_Button01"]
+[connection signal="button_pressed" from="Gears/StaticBody3D/Gear_Usable_02/PushButton_02/InteractableAreaButton" to="." method="_GearInteraction_Button02"]
+[connection signal="button_pressed" from="Gears/StaticBody3D/Gear_Usable_03/PushButton_03/InteractableAreaButton" to="." method="_GearInteraction_Button03"]
+[connection signal="button_pressed" from="Gears/StaticBody3D/Gear_Usable_04/PushButton_04/InteractableAreaButton" to="." method="_GearInteraction_Button04"]
+
+[editable path="Gears/StaticBody3D/Gear_Usable_01/PushButton_01"]
+[editable path="Gears/StaticBody3D/Gear_Usable_02/PushButton_02"]
+[editable path="Gears/StaticBody3D/Gear_Usable_03/PushButton_03"]
+[editable path="Gears/StaticBody3D/Gear_Usable_04/PushButton_04"]
