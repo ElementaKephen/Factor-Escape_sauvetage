@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dtmcekqqd0ho6"]
+
+[ext_resource type="PackedScene" uid="uid://bjsxn4nkkjypc" path="res://ALEXIS/Scenes/Intégrations/Quota_horaire_texturé.glb" id="1_0qxmo"]
+
+[node name="Quota_horaire_texturé" unique_id=2128373399 instance=ExtResource("1_0qxmo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005514145, 0, 0)
+
+[node name="plaque cota" parent="." index="0" unique_id=455958694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008088112, 1.7033, 0)
+
+[node name="plaque chiffre" parent="." index="1" unique_id=1320198310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008088112, 1.4567595, 0)
+
+[node name="plaque " parent="." index="2" unique_id=666701560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008088112, 1.4567595, 0)
+
+[node name="meca cilynddre" parent="." index="3" unique_id=372476865]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.008088112, 1.4567595, 0)
+
+[node name="Horaire_tableau" parent="." index="4" unique_id=1820393136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008088112, 1.7783003, -2.1242268)
+
+[node name="Horaire_etiquette_001" parent="." index="5" unique_id=150000478]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.013314247, 1.5153751, -2.111311)
+
+[node name="Horaire_etiquette" parent="." index="6" unique_id=1015254698]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.0055999756, 1.5153751, -2.744181)
+
+[node name="Horaire_demi chaine" parent="." index="7" unique_id=1929957616]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.008088112, 1.7779942, -2.1242268)
+
+[node name="demi chane" parent="." index="8" unique_id=469673028]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.008088112, 1.6050162, 0)
+
+[node name="demi chaine_001" parent="." index="9" unique_id=1415057858]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.008088112, 1.7779942, 0)
