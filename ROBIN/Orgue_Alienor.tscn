@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b7tr8i2fi47kd"]
+
+[ext_resource type="PackedScene" uid="uid://bdb0iihf0ui0c" path="res://assets/meshes/Orgue/asset_ORGUE A VAPEUR.glb" id="1_g1no6"]
+
+[node name="_" unique_id=2054659329 instance=ExtResource("1_g1no6")]
