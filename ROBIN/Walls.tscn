@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bydw1jqvxpd3b"]
+
+[ext_resource type="PackedScene" uid="uid://oq88oy8dyjsn" path="res://assets/meshes/Walls/Murs.glb" id="1_8mqjc"]
+[ext_resource type="PackedScene" uid="uid://dkioy44egr87k" path="res://assets/meshes/Walls/Mur_fond.glb" id="2_lk65d"]
+
+[node name="Murs" unique_id=940013422 instance=ExtResource("1_8mqjc")]
+
+[node name="Mur_fond" parent="." index="18" unique_id=1823442920 instance=ExtResource("2_lk65d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34348965, -0.29053307, 0.3874545)
