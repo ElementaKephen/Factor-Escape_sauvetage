@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://iwsutx56uotn"]
+
+[ext_resource type="PackedScene" uid="uid://xn4dm6foqwqh" path="res://BRIK.glb" id="1_my6j2"]
+
+[node name="BRIK" unique_id=709444008 instance=ExtResource("1_my6j2")]
+
+[node name="brique" parent="." index="0" unique_id=1859175933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
