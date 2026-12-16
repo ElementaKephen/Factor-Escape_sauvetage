@@ -18,7 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://ct3p5sgwvkmva" path="res://assets/meshes/control_pad/control_pad.tscn" id="13_51xax"]
 [ext_resource type="Material" uid="uid://bhchqeutlu0os" path="res://assets/maps/holodeck/materials/floor.material" id="18_sr5qv"]
 [ext_resource type="PackedScene" uid="uid://bnkpivnu1wjv" path="res://ALEXIS/Scenes/Scene_integration_temporaire.fbx" id="19_tdl00"]
-[ext_resource type="Material" path="res://assets/wahooney.itch.io/blue_grid.tres" id="20_nk5cw"]
+[ext_resource type="Material" uid="uid://hwmploo5xam8" path="res://assets/wahooney.itch.io/blue_grid.tres" id="20_nk5cw"]
 [ext_resource type="PackedScene" uid="uid://gac8ywjs84u0" path="res://ALEXIS/Scenes/Intégrations/conveyor.tscn" id="21_tdl00"]
 [ext_resource type="PackedScene" path="res://ALEXIS/Scenes/Intégrations/workbench.tscn" id="23_148ws"]
 [ext_resource type="PackedScene" uid="uid://gd5p4ifbwbsx" path="res://ALEXIS/Scenes/Intégrations/gear.tscn" id="23_uvnkc"]
@@ -915,7 +915,7 @@ transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0)
 shape = SubResource("ConvexPolygonShape3D_kaxp4")
 
 [node name="Wall_02" type="MeshInstance3D" parent="V1/Walls" index="1" unique_id=1172690510]
-transform = Transform3D(4.48, 0, 0, 0, 5, 0, 0, 0, 1, 25.619877, 2.8949406, 0.16520715)
+transform = Transform3D(4.48, 0, 0, 0, 5, 0, 0, 0, 1, 25.619877, 2.8949406, 0.1754216)
 mesh = SubResource("BoxMesh_v2esc")
 surface_material_override/0 = ExtResource("20_nk5cw")
 
@@ -1012,7 +1012,7 @@ mesh = SubResource("ArrayMesh_on06j")
 skeleton = NodePath("")
 
 [node name="I_petit2" type="MeshInstance3D" parent="." index="15" unique_id=1065868267]
-transform = Transform3D(2.4, 0, 0, 0, -1.04907336e-07, -2.4, 0, 2.4, -1.04907336e-07, 25.166573, 2.2536578, 1.9444754)
+transform = Transform3D(2.4, 0, 0, 0, -1.04907336e-07, -2.4, 0, 2.4, -1.04907336e-07, 25.166573, 2.2000272, 1.9444754)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
@@ -1022,7 +1022,7 @@ mesh = SubResource("ArrayMesh_060l6")
 skeleton = NodePath("")
 
 [node name="tuyau_T3" type="MeshInstance3D" parent="." index="17" unique_id=226775358]
-transform = Transform3D(2.323934, 0, 0, 0, -2.323934, 2.0316477e-07, 0, -2.0316477e-07, -2.323934, 25.166067, 2.596384, 1.6461077)
+transform = Transform3D(2.323934, 0, 0, 0, -2.323934, 2.0316477e-07, 0, -2.0316477e-07, -2.323934, 25.166067, 2.520852, 1.6327367)
 mesh = SubResource("ArrayMesh_7chfu")
 skeleton = NodePath("")
 
@@ -1036,267 +1036,287 @@ transform = Transform3D(2.323934, 0, 0, 0, -2.3239338, 3.5090426e-07, 0, -3.5090
 mesh = SubResource("ArrayMesh_7chfu")
 skeleton = NodePath("")
 
-[node name="I_petit4" type="MeshInstance3D" parent="." index="20" unique_id=765339227]
+[node name="tuyau_T5" type="MeshInstance3D" parent="." index="20" unique_id=1449447124]
+transform = Transform3D(-1.0158239e-07, 0, -2.3239338, 0, 2.3239338, 0, 2.323934, 0, -1.0158237e-07, 23.86929, 3.093507, 1.5936807)
+mesh = SubResource("ArrayMesh_7chfu")
+skeleton = NodePath("")
+
+[node name="I_petit4" type="MeshInstance3D" parent="." index="21" unique_id=765339227]
 transform = Transform3D(2.3999949, -3.364247e-21, -7.1054274e-15, -1.6940659e-21, -2.3999949, 6.294421e-07, 7.1054274e-15, -6.294422e-07, -2.3999949, 21.04795, 2.498655, -1.5982616)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="tuyau_X2" type="MeshInstance3D" parent="." index="21" unique_id=1110927813]
+[node name="tuyau_X2" type="MeshInstance3D" parent="." index="22" unique_id=1110927813]
 transform = Transform3D(2.323934, 0, 0, 0, 2.323934, 0, 0, 0, 2.323934, 25.169188, 1.2865869, 2.9060588)
 mesh = SubResource("ArrayMesh_060l6")
 skeleton = NodePath("")
 
-[node name="tuyau_T6" type="MeshInstance3D" parent="." index="22" unique_id=1055434683]
+[node name="tuyau_T6" type="MeshInstance3D" parent="." index="23" unique_id=1055434683]
 transform = Transform3D(2.323934, 0, 0, 0, 2.323934, -5.5406906e-07, 0, 5.5406906e-07, 2.323934, 25.201347, 2.4735777, 4.1315055)
 mesh = SubResource("ArrayMesh_7chfu")
 skeleton = NodePath("")
 
-[node name="tuyau_T7" type="MeshInstance3D" parent="." index="23" unique_id=1356841322]
+[node name="tuyau_T7" type="MeshInstance3D" parent="." index="24" unique_id=1356841322]
 transform = Transform3D(2.323934, 0, 0, 0, 2.323934, -5.5406906e-07, 0, 5.5406906e-07, 2.323934, 16.957531, 4.331326, 3.5398104)
 mesh = SubResource("ArrayMesh_7chfu")
 skeleton = NodePath("")
 
-[node name="tuyau_X3" type="MeshInstance3D" parent="." index="24" unique_id=447953610]
+[node name="tuyau_X3" type="MeshInstance3D" parent="." index="25" unique_id=447953610]
 transform = Transform3D(-1.0158238e-07, 0, 2.3239338, 0, 2.323934, 0, -2.3239338, 0, -1.0158238e-07, 24.502748, 3.7231383, 0.98591065)
 mesh = SubResource("ArrayMesh_060l6")
 skeleton = NodePath("")
 
-[node name="tuyau_X4" type="MeshInstance3D" parent="." index="25" unique_id=1143477544]
+[node name="tuyau_X6" type="MeshInstance3D" parent="." index="26" unique_id=1080876611]
+transform = Transform3D(-2.3239336, 0, -2.0316473e-07, 0, 2.3239336, 0, 2.0316473e-07, 0, -2.3239336, 24.334585, 3.109866, 5.4330697)
+mesh = SubResource("ArrayMesh_060l6")
+skeleton = NodePath("")
+
+[node name="tuyau_X4" type="MeshInstance3D" parent="." index="27" unique_id=1143477544]
 transform = Transform3D(-1.0158236e-07, 0, 2.3239334, 0, 2.323934, 0, -2.3239334, 0, -1.0158236e-07, 23.218195, 4.3496785, 0.98591083)
 mesh = SubResource("ArrayMesh_060l6")
 skeleton = NodePath("")
 
-[node name="tuyau_X5" type="MeshInstance3D" parent="." index="26" unique_id=897334366]
+[node name="tuyau_X5" type="MeshInstance3D" parent="." index="28" unique_id=897334366]
 transform = Transform3D(2.3239334, 0, 0, 0, 2.323934, 0, 0, 0, 2.3239334, 18.178398, 4.3134394, 1.5932955)
 mesh = SubResource("ArrayMesh_060l6")
 skeleton = NodePath("")
 
-[node name="tuyau_L3" type="MeshInstance3D" parent="." index="27" unique_id=1223051898]
-transform = Transform3D(2.3428538, 0, 0, 0, -0.024943013, -2.342721, 0, 2.342721, -0.024943013, 25.169582, 2.2499151, 2.5846062)
+[node name="tuyau_L3" type="MeshInstance3D" parent="." index="29" unique_id=1223051898]
+transform = Transform3D(2.3428538, 0, 0, 0, -0.024943013, -2.342721, 0, 2.342721, -0.024943013, 25.169582, 2.207878, 2.5846062)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L4" type="MeshInstance3D" parent="." index="28" unique_id=1433292017]
+[node name="tuyau_L4" type="MeshInstance3D" parent="." index="30" unique_id=1433292017]
 transform = Transform3D(2.3428538, 0, 0, 0, -0.024943013, -2.342721, 0, 2.342721, -0.024943013, 25.196285, 3.3965268, 1.2805866)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L5" type="MeshInstance3D" parent="." index="29" unique_id=163544864]
+[node name="tuyau_L5" type="MeshInstance3D" parent="." index="31" unique_id=163544864]
 transform = Transform3D(4.4764565e-15, 1.02409395e-07, 2.3428538, 2.3428538, -1.02409395e-07, 0, 1.02409395e-07, 2.3428538, -1.02409395e-07, 23.866627, 4.051016, 0.654245)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="I_petit5" type="MeshInstance3D" parent="." index="30" unique_id=428010914]
+[node name="I_petit5" type="MeshInstance3D" parent="." index="32" unique_id=428010914]
 transform = Transform3D(2.3999996, 0, 0, 0, 2.3999996, 0, 0, 0, 2.3999996, 25.16322, 0.6514141, 1.623878)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="tuyau_L7" type="MeshInstance3D" parent="." index="31" unique_id=1940508782]
+[node name="tuyau_L7" type="MeshInstance3D" parent="." index="33" unique_id=1940508782]
 transform = Transform3D(-1.02408706e-07, -2.3428428, 8.952819e-15, 1.02408706e-07, 4.4764357e-15, 2.342829, -2.342838, 1.0240891e-07, 1.0240831e-07, 23.573717, 3.3941603, 0.9717778)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L13" type="MeshInstance3D" parent="." index="32" unique_id=47320800]
-transform = Transform3D(2.3428383, -2.0481782e-07, -2.0481667e-07, -2.0481743e-07, -2.3428428, 0, -2.0481743e-07, 1.7905743e-14, -2.3428297, 23.87132, 3.0872433, 0.9717778)
+[node name="tuyau_L13" type="MeshInstance3D" parent="." index="34" unique_id=47320800]
+transform = Transform3D(2.3428383, -2.0481782e-07, -2.0481667e-07, -2.0481743e-07, -2.3428428, 0, -2.0481743e-07, 1.7905743e-14, -2.3428297, 23.86796, 3.097755, 0.9717778)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L8" type="MeshInstance3D" parent="." index="33" unique_id=1915612007]
+[node name="tuyau_L8" type="MeshInstance3D" parent="." index="35" unique_id=1915612007]
 transform = Transform3D(-0.024031635, 0.0006659971, -2.3427174, -0.00093294436, -2.3428364, -0.00065646786, -2.3427112, 0.0009261125, 0.02403179, 24.501965, 3.7387266, 0.98469263)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L9" type="MeshInstance3D" parent="." index="34" unique_id=474866148]
+[node name="tuyau_L9" type="MeshInstance3D" parent="." index="36" unique_id=474866148]
 transform = Transform3D(-1.0240893e-07, 2.3428493, 8.95285e-15, -1.0240893e-07, 4.476448e-15, -2.3428373, -2.3428433, -1.02409196e-07, 1.0240867e-07, 24.80927, 4.044396, 0.9804821)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L15" type="MeshInstance3D" parent="." index="35" unique_id=957996682]
+[node name="tuyau_L15" type="MeshInstance3D" parent="." index="37" unique_id=957996682]
 transform = Transform3D(1.0240891e-07, -8.952896e-15, 2.3428376, -2.0481782e-07, -2.3428493, 0, 2.3428428, -2.0481839e-07, -1.02408684e-07, 16.94649, 4.3833637, 5.4073677)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L18" type="MeshInstance3D" parent="." index="36" unique_id=576118404]
+[node name="tuyau_L18" type="MeshInstance3D" parent="." index="38" unique_id=576118404]
 transform = Transform3D(-1.0240893e-07, 0, 2.3428373, 0, 2.3428495, 0, -2.3428433, 0, -1.0240867e-07, 18.189154, 4.920559, 1.5957755)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L19" type="MeshInstance3D" parent="." index="37" unique_id=1206934689]
+[node name="tuyau_L19" type="MeshInstance3D" parent="." index="39" unique_id=1206934689]
 transform = Transform3D(-2.333928, 0, 0.20419186, 0, 2.3428495, 0, -0.20419241, 0, -2.333922, 16.943966, 4.367134, 5.409468)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L17" type="MeshInstance3D" parent="." index="38" unique_id=1238147240]
+[node name="tuyau_L17" type="MeshInstance3D" parent="." index="40" unique_id=1238147240]
 transform = Transform3D(-1.0240891e-07, -2.3428495, 0, 2.3428428, -1.024092e-07, 0, 0, 0, 2.3428376, 18.498888, 4.6399484, 0.9680861)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L20" type="MeshInstance3D" parent="." index="39" unique_id=256163901]
+[node name="tuyau_L20" type="MeshInstance3D" parent="." index="41" unique_id=256163901]
 transform = Transform3D(1.0240891e-07, 2.3428497, -2.0481738e-07, 2.3428428, -1.0240922e-07, 0, -8.9528714e-15, -2.0481843e-07, -2.3428378, 17.848566, 4.6399484, 2.2205565)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L21" type="MeshInstance3D" parent="." index="40" unique_id=46046320]
+[node name="tuyau_L21" type="MeshInstance3D" parent="." index="42" unique_id=46046320]
 transform = Transform3D(-1.02408904e-07, -2.3428497, 0, 2.3428426, -1.0240922e-07, 0, 0, 0, 2.342838, 17.278606, 4.6399484, 2.2205565)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L22" type="MeshInstance3D" parent="." index="41" unique_id=1931912193]
+[node name="tuyau_L22" type="MeshInstance3D" parent="." index="43" unique_id=1931912193]
 transform = Transform3D(-1.02408904e-07, -2.3428497, 0, 2.3428426, -1.0240922e-07, 0, 0, 0, 2.342838, 17.278606, 4.6399484, 2.2504325)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L10" type="MeshInstance3D" parent="." index="42" unique_id=1424016654]
+[node name="tuyau_L10" type="MeshInstance3D" parent="." index="44" unique_id=1424016654]
 transform = Transform3D(-1.0240937e-07, 0, -2.3428457, 0, 2.3428462, 0, 2.3428533, 0, -1.0240904e-07, 25.205667, 3.7359827, 5.427458)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L11" type="MeshInstance3D" parent="." index="43" unique_id=1669772189]
+[node name="tuyau_L11" type="MeshInstance3D" parent="." index="45" unique_id=1669772189]
 transform = Transform3D(2.3428538, 4.096371e-07, 7.105421e-14, -4.0961396e-07, 2.3427157, -0.02494286, -4.3609907e-09, 0.02494287, 2.3427155, 25.19687, 3.1177964, 2.2498493)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L12" type="MeshInstance3D" parent="." index="44" unique_id=551063554]
+[node name="tuyau_L12" type="MeshInstance3D" parent="." index="46" unique_id=551063554]
 transform = Transform3D(-2.3428538, -2.0481865e-07, 7.1054274e-14, 2.0480708e-07, -2.3427176, -0.02494288, 2.180414e-09, -0.024942888, 2.3427174, 25.19687, 3.1177964, 2.2498493)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="tuyau_L14" type="MeshInstance3D" parent="." index="45" unique_id=2096352284]
+[node name="tuyau_L14" type="MeshInstance3D" parent="." index="47" unique_id=2096352284]
 transform = Transform3D(-2.3428538, 2.0481873e-07, 0, 2.1805875e-09, 0.024943, -2.3427203, -2.0480718e-07, -2.3427205, -0.024943005, 25.175987, 1.5930524, 1.9525175)
 mesh = SubResource("ArrayMesh_la7o1")
 skeleton = NodePath("")
 
-[node name="I_petit6" type="MeshInstance3D" parent="." index="46" unique_id=845769284]
+[node name="tuyau_L16" type="MeshInstance3D" parent="." index="48" unique_id=522226119]
+transform = Transform3D(2.3428538, 0, 0, 0, -2.3428533, 2.0481872e-07, 0, -2.0481875e-07, -2.342853, 24.49739, 1.9151483, 4.1595006)
+mesh = SubResource("ArrayMesh_la7o1")
+skeleton = NodePath("")
+
+[node name="I_petit6" type="MeshInstance3D" parent="." index="49" unique_id=845769284]
 transform = Transform3D(-1.04906896e-07, -2.3999906, -3.618568e-20, -2.399991, 1.04906974e-07, 6.294412e-07, -6.294412e-07, 2.7513763e-14, -2.3999922, 22.910292, 4.6688914, 0.9794579)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit7" type="MeshInstance3D" parent="." index="47" unique_id=1833367884]
+[node name="I_petit7" type="MeshInstance3D" parent="." index="50" unique_id=1833367884]
 transform = Transform3D(-1.0490701e-07, -2.399993, -2.2090934e-20, -2.3999934, 1.0490706e-07, 6.2944184e-07, -6.294418e-07, 2.7513782e-14, -2.3999941, 24.186432, 4.6688914, 0.9794579)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit16" type="MeshInstance3D" parent="." index="48" unique_id=1524975660]
+[node name="I_petit16" type="MeshInstance3D" parent="." index="51" unique_id=1524975660]
 transform = Transform3D(4.5856322e-15, -1.0490702e-07, 2.3999941, -2.3999932, -1.0490702e-07, 0, 1.0490703e-07, -2.399993, -1.0490707e-07, 16.95938, 4.647592, 3.2231061)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit17" type="MeshInstance3D" parent="." index="49" unique_id=721658027]
+[node name="I_petit17" type="MeshInstance3D" parent="." index="52" unique_id=721658027]
 transform = Transform3D(-1.0490702e-07, 2.3999927, 0, -2.399993, -1.04907016e-07, 0, 0, 0, 2.3999941, 17.234186, 4.647592, 2.2350113)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit9" type="MeshInstance3D" parent="." index="50" unique_id=249279248]
+[node name="I_petit9" type="MeshInstance3D" parent="." index="53" unique_id=249279248]
 transform = Transform3D(2.3999984, 0, 0, 0, -2.3999987, 6.294432e-07, 0, -6.294432e-07, -2.3999987, 25.208538, 2.5242386, 4.142809)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit18" type="MeshInstance3D" parent="." index="51" unique_id=45231950]
+[node name="I_petit20" type="MeshInstance3D" parent="." index="54" unique_id=1637443266]
+transform = Transform3D(2.3999984, 0, 0, 0, -2.3999987, 6.294432e-07, 0, -6.294432e-07, -2.3999987, 24.479319, 3.107301, 1.6213905)
+mesh = SubResource("ArrayMesh_aq7nu")
+skeleton = NodePath("")
+
+[node name="I_petit18" type="MeshInstance3D" parent="." index="55" unique_id=45231950]
 transform = Transform3D(2.3999984, 0, 0, 0, -2.3999987, 6.294432e-07, 0, -6.294432e-07, -2.3999987, 23.225075, 4.3622704, 0.942835)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit10" type="MeshInstance3D" parent="." index="52" unique_id=527261501]
+[node name="I_petit10" type="MeshInstance3D" parent="." index="56" unique_id=527261501]
 transform = Transform3D(2.3999984, 0, 0, 0, -9.4416464e-07, -2.3999984, 0, 2.3999984, -9.4416464e-07, 25.205408, 2.8020117, 5.736044)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit19" type="MeshInstance3D" parent="." index="53" unique_id=1495308935]
-transform = Transform3D(2.3999984, 0, 0, 0, -9.4416464e-07, -2.3999984, 0, 2.3999984, -9.4416464e-07, 25.205408, 3.43232, 5.7611876)
+[node name="I_petit19" type="MeshInstance3D" parent="." index="57" unique_id=1495308935]
+transform = Transform3D(2.3999984, 0, 0, 0, -9.4416464e-07, -2.3999984, 0, 2.3999984, -9.4416464e-07, 25.205408, 3.43232, 5.736654)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit11" type="MeshInstance3D" parent="." index="54" unique_id=130419485]
+[node name="I_petit11" type="MeshInstance3D" parent="." index="58" unique_id=130419485]
 transform = Transform3D(2.3999987, 0, 0, 0, 7.3435035e-07, 2.3999987, 0, -2.3999987, 7.3435035e-07, 25.175558, 3.4253068, 4.5180106)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit12" type="MeshInstance3D" parent="." index="55" unique_id=59236846]
+[node name="I_petit12" type="MeshInstance3D" parent="." index="59" unique_id=59236846]
 transform = Transform3D(2.3999991, 0, 0, 0, -5.2453606e-07, -2.3999991, 0, 2.3999991, -5.2453606e-07, 25.1633, 1.6028996, 3.21397)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit13" type="MeshInstance3D" parent="." index="56" unique_id=650273389]
+[node name="I_petit13" type="MeshInstance3D" parent="." index="60" unique_id=650273389]
 transform = Transform3D(2.3999996, 0, 0, 0, 3.1472175e-07, 2.3999996, 0, -2.3999996, 3.1472175e-07, 25.157963, 1.6063962, 2.59592)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_moyen2" type="MeshInstance3D" parent="." index="57" unique_id=374761744]
+[node name="I_moyen2" type="MeshInstance3D" parent="." index="61" unique_id=374761744]
 transform = Transform3D(2.323934, 0, 0, 0, -5.07912e-07, -2.323934, 0, 2.323934, -5.07912e-07, 25.188358, 3.4337041, 2.569847)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen12" type="MeshInstance3D" parent="." index="58" unique_id=429366456]
+[node name="I_moyen12" type="MeshInstance3D" parent="." index="62" unique_id=429366456]
 transform = Transform3D(2.323934, 0, 0, 0, -5.07912e-07, -2.323934, 0, 2.323934, -5.07912e-07, 16.96371, 4.672559, 3.8497758)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen15" type="MeshInstance3D" parent="." index="59" unique_id=185014349]
+[node name="I_moyen15" type="MeshInstance3D" parent="." index="63" unique_id=185014349]
 transform = Transform3D(2.323934, 0, 0, 0, 2.323934, 0, 0, 0, 2.323934, 16.96371, 3.084274, 3.5407436)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen16" type="MeshInstance3D" parent="." index="60" unique_id=422261155]
+[node name="I_moyen16" type="MeshInstance3D" parent="." index="64" unique_id=422261155]
 transform = Transform3D(-1.0158239e-07, -2.323934, 0, -1.0158239e-07, 4.4403072e-15, -2.323934, 2.323934, -1.0158239e-07, -1.0158239e-07, 22.28492, 4.650071, 0.9650892)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen17" type="MeshInstance3D" parent="." index="61" unique_id=1861646883]
+[node name="I_moyen17" type="MeshInstance3D" parent="." index="65" unique_id=1861646883]
 transform = Transform3D(-1.0158239e-07, -2.323934, 0, -1.0158239e-07, 4.4403072e-15, -2.323934, 2.323934, -1.0158239e-07, -1.0158239e-07, 21.033567, 4.650071, 0.9650892)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen18" type="MeshInstance3D" parent="." index="62" unique_id=1845903111]
+[node name="I_moyen18" type="MeshInstance3D" parent="." index="66" unique_id=1845903111]
 transform = Transform3D(-1.0158239e-07, -2.323934, 0, -1.0158239e-07, 4.4403072e-15, -2.323934, 2.323934, -1.0158239e-07, -1.0158239e-07, 19.762392, 4.650071, 0.9650892)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen19" type="MeshInstance3D" parent="." index="63" unique_id=1551997879]
+[node name="I_moyen19" type="MeshInstance3D" parent="." index="67" unique_id=1551997879]
 transform = Transform3D(-1.0158239e-07, 0, -2.323934, 0, 2.323934, 0, 2.323934, 0, -1.0158239e-07, 18.19894, 3.0411558, 1.5987002)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen3" type="MeshInstance3D" parent="." index="64" unique_id=253217243]
+[node name="I_moyen3" type="MeshInstance3D" parent="." index="68" unique_id=253217243]
 transform = Transform3D(2.323934, 0, 0, 0, 3.0474718e-07, 2.323934, 0, -2.323934, 3.0474718e-07, 25.188358, 2.7952404, 3.840549)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen5" type="MeshInstance3D" parent="." index="65" unique_id=777211902]
+[node name="I_moyen5" type="MeshInstance3D" parent="." index="69" unique_id=777211902]
 transform = Transform3D(-1.0158239e-07, -2.323934, -1.0158239e-07, 0, -1.0158239e-07, 2.323934, -2.323934, 1.0158239e-07, 4.4403072e-15, 24.887325, 4.058291, 5.411047)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen6" type="MeshInstance3D" parent="." index="66" unique_id=1349474116]
+[node name="I_moyen6" type="MeshInstance3D" parent="." index="70" unique_id=1349474116]
 transform = Transform3D(-1.0158239e-07, -2.323934, -1.0158239e-07, 0, -1.0158239e-07, 2.323934, -2.323934, 1.0158239e-07, 4.4403072e-15, 23.612968, 4.058291, 5.411047)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen7" type="MeshInstance3D" parent="." index="67" unique_id=1695116129]
+[node name="I_moyen7" type="MeshInstance3D" parent="." index="71" unique_id=1695116129]
 transform = Transform3D(-1.0158239e-07, -2.323934, -1.0158239e-07, 0, -1.0158239e-07, 2.323934, -2.323934, 1.0158239e-07, 4.4403072e-15, 22.338512, 4.058291, 5.411047)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen8" type="MeshInstance3D" parent="." index="68" unique_id=1160551200]
+[node name="I_moyen8" type="MeshInstance3D" parent="." index="72" unique_id=1160551200]
 transform = Transform3D(-1.0158239e-07, -2.323934, -1.0158239e-07, 0, -1.0158239e-07, 2.323934, -2.323934, 1.0158239e-07, 4.4403072e-15, 21.075624, 4.058291, 5.411047)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen9" type="MeshInstance3D" parent="." index="69" unique_id=2010899759]
+[node name="I_moyen9" type="MeshInstance3D" parent="." index="73" unique_id=2010899759]
 transform = Transform3D(-1.0158239e-07, -2.323934, -1.0158239e-07, 0, -1.0158239e-07, 2.323934, -2.323934, 1.0158239e-07, 4.4403072e-15, 19.794485, 4.058291, 5.411047)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_moyen10" type="MeshInstance3D" parent="." index="70" unique_id=550217825]
+[node name="I_moyen10" type="MeshInstance3D" parent="." index="74" unique_id=550217825]
 transform = Transform3D(-1.0158239e-07, -2.323934, -1.0158239e-07, 0, -1.0158239e-07, 2.323934, -2.323934, 1.0158239e-07, 4.4403072e-15, 18.528393, 4.058291, 5.411047)
 mesh = SubResource("ArrayMesh_s0rd8")
 skeleton = NodePath("")
 
-[node name="I_petit14" type="MeshInstance3D" parent="." index="71" unique_id=1503530913]
+[node name="I_petit14" type="MeshInstance3D" parent="." index="75" unique_id=1503530913]
 transform = Transform3D(2.4, 0, 0, 0, 2.4, 0, 0, 0, 2.4, 25.16322, 0.63202024, 2.9137313)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
 
-[node name="I_petit15" type="MeshInstance3D" parent="." index="72" unique_id=944967117]
+[node name="I_petit15" type="MeshInstance3D" parent="." index="76" unique_id=944967117]
 transform = Transform3D(2.399999, 0, 0, 0, 7.3435046e-07, 2.399999, 0, -2.399999, 7.3435046e-07, 25.175558, 3.4253068, 5.157097)
 mesh = SubResource("ArrayMesh_aq7nu")
 skeleton = NodePath("")
