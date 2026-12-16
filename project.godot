@@ -41,6 +41,7 @@ singletons=["res://addons/godot-openxr/config/godot_openxr.gdnlib"]
 [global_group]
 
 Produit=""
+Capsule=""
 
 [gui]
 
