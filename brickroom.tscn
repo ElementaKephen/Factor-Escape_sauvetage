@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bbjw53vhm4tgo"]
+
+[ext_resource type="PackedScene" uid="uid://b6av7thryfhes" path="res://assets/meshes/Walls_room/Brickroom.glb" id="1_41ra4"]
+
+[node name="Brickroom" unique_id=991354424 instance=ExtResource("1_41ra4")]
