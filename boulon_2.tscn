@@ -2,10 +2,19 @@
 
 [ext_resource type="PackedScene" uid="uid://bvwaotlnfusbl" path="res://boulon.glb" id="1_jmm3t"]
 
-[node name="boulon2" unique_id=683913421 groups=["boulon"] instance=ExtResource("1_jmm3t")]
+[sub_resource type="BoxShape3D" id="BoxShape3D_jmm3t"]
+size = Vector3(0.027801514, 0.05848694, 0.025100708)
 
-[node name="boulon" parent="." index="0" unique_id=1949528835]
+[node name="boulon2" unique_id=566160096 instance=ExtResource("1_jmm3t")]
+
+[node name="boulon" parent="." index="0" unique_id=1567332132]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 
-[node name="tige filetée" parent="." index="1" unique_id=1995580597]
+[node name="tige filetée" parent="." index="1" unique_id=2069303851]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="." index="2" unique_id=272303992]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1818788786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0008087158, 0.022239685, -0.00011444092)
+shape = SubResource("BoxShape3D_jmm3t")
