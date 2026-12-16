@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://b1etfdofqq8qy" path="res://assets/meshes/phonographe/phonographe_carre_Normal_Utility - Raw.png" id="12_6ocqs"]
 [ext_resource type="Texture2D" uid="uid://c60ksp2s4b0s1" path="res://assets/meshes/phonographe/phonographe_verre_BaseColor_ACES - ACEScg.exr-verre_Alpha_Utility - Raw.png" id="13_hkbc4"]
 [ext_resource type="Texture2D" uid="uid://b0xyghh1lg1kf" path="res://assets/meshes/phonographe/phonographe_verre_Emission_ACES - ACEScg.png" id="14_dg35m"]
+[ext_resource type="AudioStream" uid="uid://bgajg86d1vnxw" path="res://PIERRE menhir/mélodie.mp3" id="15_ng4fm"]
 [ext_resource type="Texture2D" uid="uid://d20tktis130e4" path="res://assets/meshes/phonographe/phonographe_verre_Metallic_Utility - Raw.exr-verre_Roughness_Utility - Raw.png" id="15_v48ne"]
 [ext_resource type="Texture2D" uid="uid://cg53h35gwjfsf" path="res://assets/meshes/phonographe/phonographe_verre_Normal_Utility - Raw.png" id="16_exl57"]
 [ext_resource type="Texture2D" uid="uid://dfx1b5g5d87jq" path="res://assets/meshes/phonographe/phonographe_cadran_BaseColor_ACES - ACEScg.exr-cadran_Alpha_Utility - Raw.png" id="17_5114a"]
@@ -70,7 +71,6 @@
 [ext_resource type="Texture2D" uid="uid://c8tuf08pa1vag" path="res://assets/meshes/phonographe/phonographe_metal 2_Metallic_Utility - Raw.exr-metal 2_Roughness_Utility - Raw.png" id="68_n58e0"]
 [ext_resource type="Texture2D" uid="uid://vh42e6e8co5x" path="res://assets/meshes/phonographe/phonographe_metal 2_Normal_Utility - Raw.png" id="69_qteff"]
 [ext_resource type="Script" uid="uid://dlojnwxo25bky" path="res://addons/godot-xr-tools/interactables/interactable_handle.gd" id="70_tdjr8"]
-[ext_resource type="AudioStream" uid="uid://d4b5ct1b4t64i" path="res://PIERRE menhir/idoberg-bells-melody-loop-266598.mp3" id="71_ng4fm"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_31emb"]
 
@@ -1243,6 +1243,10 @@ picked_up_layer = 16777215
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HingeOrigin/InteractableHinge/Handle1/InteractableHandle" unique_id=894374946]
 shape = SubResource("BoxShape3D_ng4fm")
 
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="HingeOrigin/InteractableHinge" unique_id=989260630]
+transform = Transform3D(0.24999999, 0, -0.4330127, 0, 0.5, 0, 0.4330127, 0, 0.24999999, -0.09641467, 0.22435807, 0.00457561)
+stream = ExtResource("15_ng4fm")
+
 [node name="phonographe_body" type="Node3D" parent="." unique_id=980736701]
 
 [node name="aiguille disue" type="MeshInstance3D" parent="phonographe_body" unique_id=67657699]
@@ -1309,6 +1313,4 @@ transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_mtkaw")
 skeleton = NodePath("")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=989260630]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.026340261, 0.87958896, 0)
-stream = ExtResource("71_ng4fm")
+[connection signal="hinge_moved" from="HingeOrigin/InteractableHinge" to="HingeOrigin/InteractableHinge" method="_verifier_declenchement_audio"]

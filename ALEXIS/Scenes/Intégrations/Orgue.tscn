@@ -20,7 +20,11 @@
 [ext_resource type="Texture2D" uid="uid://uuxkkyksh4q5" path="res://assets/meshes/Orgue/asset_ORGUE A VAPEUR_pression_cadrent_Metallic_Utility - Raw.1001-pression_cadrent_Roughness_Utility - Raw.png" id="17_2j1cm"]
 [ext_resource type="Texture2D" uid="uid://dvlcei60ae03a" path="res://assets/meshes/Orgue/asset_ORGUE A VAPEUR_pression_cadrent_Normal_Utility - Raw.png" id="18_5l6te"]
 [ext_resource type="Script" uid="uid://dknbw3t6cl0b7" path="res://area_3d.gd" id="19_5pojb"]
-[ext_resource type="AudioStream" uid="uid://cmej6opwloah8" path="res://PIERRE menhir/eritnhut1992-buzzer-or-wrong-answer-20582.mp3" id="20_38b15"]
+[ext_resource type="AudioStream" uid="uid://gqewvxx3ku76" path="res://PIERRE menhir/Note1.mp3" id="21_n88ok"]
+[ext_resource type="AudioStream" uid="uid://dqvdx2p07j0xq" path="res://PIERRE menhir/Note2.mp3" id="22_nyehf"]
+[ext_resource type="AudioStream" uid="uid://bxo3unyqruuo7" path="res://PIERRE menhir/Note3.mp3" id="23_tq4hk"]
+[ext_resource type="AudioStream" uid="uid://cwsiuihickpt8" path="res://PIERRE menhir/Note4.mp3" id="24_k6hja"]
+[ext_resource type="AudioStream" uid="uid://co03lxwcrma40" path="res://PIERRE menhir/Buzzer.mp3" id="25_nyehf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c6aqt"]
 resource_name = "tuyo"
@@ -1171,6 +1175,10 @@ animation_player = NodePath("../AnimationPlayer")
 transform = Transform3D(0.9999995, 9.764918e-07, 8.9565725e-07, 8.5737156e-07, 0.038527325, -0.99925756, -1.0102738e-06, 0.9992571, 0.038527295, 0.24428618, -5.9604645e-08, 0.052042723)
 shape = SubResource("CylinderShape3D_kjqrj")
 
+[node name="Son1" type="AudioStreamPlayer3D" parent="orgue_pédales/pedale_01/Area3D_01" unique_id=1660765364]
+transform = Transform3D(-9.53674e-07, 2.273736e-13, -0.99999964, 0.99999976, -2.3841852e-07, -9.536741e-07, -2.384185e-07, -0.99999964, 2.273736e-13, -1.5019845, 0.15583211, -1.8980829)
+stream = ExtResource("21_n88ok")
+
 [node name="pedale_02" type="MeshInstance3D" parent="orgue_pédales" unique_id=600554406]
 transform = Transform3D(-9.536743e-07, 1, -1.4901161e-07, -2.9802322e-08, -2.3841858e-07, -1, -1, -9.536743e-07, 5.9604645e-08, -0.84532386, 1.1100681, -1.59655)
 rotation_edit_mode = 1
@@ -1190,6 +1198,10 @@ animation_player = NodePath("../AnimationPlayer")
 transform = Transform3D(0.9999995, 9.764918e-07, 8.9565725e-07, 8.5737156e-07, 0.038527325, -0.99925756, -1.0102738e-06, 0.9992571, 0.038527295, 0.24428618, -5.9604645e-08, 0.052042723)
 shape = SubResource("CylinderShape3D_kjqrj")
 
+[node name="Son2" type="AudioStreamPlayer3D" parent="orgue_pédales/pedale_02/Area3D_02" unique_id=1828959002]
+transform = Transform3D(0.0071897428, -4.510965e-08, -0.9999742, 0.9988509, 0.04738516, 0.0071816645, 0.047383934, -0.9988767, 0.00034073216, -0.75587666, -0.5921671, -1.1305363)
+stream = ExtResource("22_nyehf")
+
 [node name="pedale_03" type="MeshInstance3D" parent="orgue_pédales" unique_id=1290676112]
 transform = Transform3D(-9.536744e-07, 1.0000001, -1.4901163e-07, -2.9802326e-08, -2.384186e-07, -1.0000001, -1.0000001, -9.536744e-07, 5.960465e-08, -0.9680036, 1.1100681, -1.59655)
 mesh = SubResource("ArrayMesh_hb7wb")
@@ -1207,6 +1219,10 @@ animation_player = NodePath("../AnimationPlayer")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="orgue_pédales/pedale_03/Area3D_03" unique_id=477386720]
 transform = Transform3D(0.9999995, 9.764918e-07, 8.9565725e-07, 8.5737156e-07, 0.038527325, -0.99925756, -1.0102738e-06, 0.9992571, 0.038527295, 0.24428618, -5.9604645e-08, 0.052042723)
 shape = SubResource("CylinderShape3D_kjqrj")
+
+[node name="Son3" type="AudioStreamPlayer3D" parent="orgue_pédales/pedale_03/Area3D_03" unique_id=2118103834]
+transform = Transform3D(-9.536742e-07, 2.2737365e-13, -0.9999999, 0.9999999, -2.3841855e-07, -9.536742e-07, -2.3841855e-07, -0.9999999, 2.2737365e-13, -1.502214, -0.79482263, -1.9793967)
+stream = ExtResource("23_tq4hk")
 
 [node name="pedale_04" type="MeshInstance3D" parent="orgue_pédales" unique_id=1587613283]
 transform = Transform3D(-9.536744e-07, 1.0000001, -1.4901163e-07, -2.9802326e-08, -2.384186e-07, -1.0000001, -1.0000001, -9.536744e-07, 5.960465e-08, -1.0946636, 1.1100681, -1.59655)
@@ -1226,23 +1242,9 @@ animation_player = NodePath("../AnimationPlayer")
 transform = Transform3D(0.9999995, 9.764918e-07, 8.9565725e-07, 8.5737156e-07, 0.038527325, -0.99925756, -1.0102738e-06, 0.9992571, 0.038527295, 0.24428618, -5.9604645e-08, 0.052042723)
 shape = SubResource("CylinderShape3D_kjqrj")
 
-[node name="Sons" type="Node3D" parent="orgue_pédales" unique_id=1618718692]
-
-[node name="Son1" type="AudioStreamPlayer3D" parent="orgue_pédales/Sons" unique_id=1660765364]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5718628, 3.0072901, -0.09465575)
-stream = ExtResource("20_38b15")
-
-[node name="Son2" type="AudioStreamPlayer3D" parent="orgue_pédales/Sons" unique_id=1828959002]
-transform = Transform3D(0.9988509, 0.0473854, 0.0071826186, -0.047384173, 0.9988767, -0.0003407339, -0.0071906955, -8.0362286e-11, 0.9999742, -1.43749, 2.2406044, -0.8406728)
-stream = ExtResource("20_38b15")
-
-[node name="Son3" type="AudioStreamPlayer3D" parent="orgue_pédales/Sons" unique_id=2118103834]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7628244, 3.0894654, -0.09433502)
-stream = ExtResource("20_38b15")
-
-[node name="Son4" type="AudioStreamPlayer3D" parent="orgue_pédales/Sons" unique_id=916261845]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6722026, 2.704327, -0.31165344)
-stream = ExtResource("20_38b15")
+[node name="Son4" type="AudioStreamPlayer3D" parent="orgue_pédales/pedale_04/Area3D_04" unique_id=916261845]
+transform = Transform3D(-9.536742e-07, 2.2737365e-13, -0.9999999, 0.9999999, -2.3841855e-07, -9.536742e-07, -2.3841855e-07, -0.9999999, 2.2737365e-13, -1.2848948, -1.5775406, -1.5942584)
+stream = ExtResource("24_k6hja")
 
 [node name="orgue_tuyaux" type="Node3D" parent="." unique_id=1806782461]
 
@@ -1265,6 +1267,9 @@ skeleton = NodePath("")
 transform = Transform3D(-1.0015255, 0.35606667, -0.39588422, -0.4490497, -1.0180053, 0.22041035, -0.2861156, 0.35134438, 1.0398346, -0.5457719, 0.017554235, 0.03344345)
 mesh = SubResource("ArrayMesh_gagyw")
 skeleton = NodePath("")
+
+[node name="Buzzzer" type="AudioStreamPlayer3D" parent="." unique_id=955025647]
+stream = ExtResource("25_nyehf")
 
 [connection signal="pedale_pressee" from="orgue_pédales/pedale_01/Area3D_01" to="." method="_on_zone_entree"]
 [connection signal="pedale_pressee" from="orgue_pédales/pedale_02/Area3D_02" to="." method="_on_zone_entree"]

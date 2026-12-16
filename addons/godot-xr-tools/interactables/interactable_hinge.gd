@@ -18,7 +18,6 @@ extends XRToolsInteractableHandleDriven
 ## Signal for hinge moved
 signal hinge_moved(angle)
 
-
 ## Hinge minimum limit
 @export var hinge_limit_min : float = -45.0: set = _set_hinge_limit_min
 
@@ -46,7 +45,7 @@ signal hinge_moved(angle)
 @onready var _default_position_rad : float = deg_to_rad(default_position)
 
 # Variables ajoutées pour la gestion de l'audio
-@onready var _audio_player: AudioStreamPlayer3D = get_node_or_null("AudioStreamPlayer3D")
+@onready var _audio_player: AudioStreamPlayer3D = $AudioStreamPlayer3D
 var _limite_atteinte: bool = false
 
 

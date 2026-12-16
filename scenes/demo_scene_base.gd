@@ -1,8 +1,6 @@
 @tool
 class_name DemoSceneBase
 extends XRToolsSceneBase
-var Capsulescene = preload("res://capsule.tscn")
-@onready var spawnpoint: Marker3D = $Spawnpoint
 
 
 func _ready():
@@ -29,11 +27,3 @@ func _on_webxr_primary_changed(webxr_primary: int) -> void:
 					f.input_action = action_name
 				if "rotation_action" in f:
 					f.rotation_action = action_name
-
-
-
-func _on_horloge_clock_win() -> void:
-	var capsule = Capsulescene.instantiate()
-	add_child(capsule)
-	Capsulescene.global_position = spawnpoint.global_position
-	pass # Replace with function body.
