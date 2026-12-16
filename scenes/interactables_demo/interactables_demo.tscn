@@ -117,6 +117,7 @@
 [ext_resource type="Texture2D" uid="uid://c5vk4d3df510h" path="res://assets/meshes/pipes/asset_Enigme_tuyaux_enigme1_visse_boulon_Metallic_Utility - Raw.1001-enigme1_visse_boulon_Roughness_Utility - Raw.png" id="115_2bmxg"]
 [ext_resource type="Texture2D" uid="uid://67soe4dn11u" path="res://assets/meshes/pipes/asset_Enigme_tuyaux_enigme1_visse_boulon_Normal_Utility - Raw.png" id="116_r8scn"]
 [ext_resource type="PackedScene" uid="uid://ce2gkffxa6ewj" path="res://assets/meshes/Walls_room/lampe suspendu.glb" id="117_7veku"]
+[ext_resource type="PackedScene" uid="uid://bu03wjr8s8oec" path="res://Tableau_horaires.tscn" id="118_ce3ns"]
 
 [sub_resource type="Sky" id="Sky_2ipfm"]
 
@@ -3577,6 +3578,9 @@ omni_attenuation = 2.633
 
 [node name="lampe suspendu" parent="I_petit15/Node3D" index="11" unique_id=1259954821 instance=ExtResource("117_7veku")]
 transform = Transform3D(1.4112606, 0, 0, 0, 4.3181734e-07, -1.4112606, 0, 1.4112606, 4.3181734e-07, -1.297559, 0.7358406, 2.8445392)
+
+[node name="Node3D" parent="." index="73" unique_id=77269908 instance=ExtResource("118_ce3ns")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8181148, 2.4271848, -2.4196856)
 
 [connection signal="Gear_usable" from="V1/Gameplay/Gear" to="V1/Gameplay/Horloge" method="_GearMoveNeedles"]
 [connection signal="clock_win" from="V1/Gameplay/Horloge" to="Interactables" method="_on_enigme_win"]
