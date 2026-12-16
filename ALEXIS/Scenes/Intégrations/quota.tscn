@@ -299,7 +299,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16926613, -0.15486102, -0.0
 script = ExtResource("11_86j2k")
 
 [node name="Minutes" type="Label3D" parent="LabelCounter" unique_id=1074248141]
-transform = Transform3D(-1.4910686e-08, 0, 0.6822335, 0, 0.34111676, 0, -0.34111676, 0, -2.9821372e-08, 0.008661211, 0.15926841, 0.13886535)
+transform = Transform3D(-1.4910686e-08, 0, 0.6822335, 0, 0.34111676, 0, -0.34111676, 0, -2.9821372e-08, 0.008661211, 0.15926841, 0.1487972)
 visible = false
 alpha_cut = 1
 text = "00"
@@ -334,7 +334,11 @@ text = "10
 font_size = 96
 
 [node name="Timer" type="Timer" parent="." unique_id=744579286]
-wait_time = 10.0
+wait_time = 90.0
 one_shot = true
 
+[node name="Timer2" type="Timer" parent="." unique_id=222797984]
+wait_time = 300.0
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_worktimer_timeout"]

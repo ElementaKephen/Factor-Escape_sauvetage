@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://ctj6pb4b6orrb"]
+[gd_scene format=4 uid="uid://bqx54elivcbcj"]
 
 [ext_resource type="PackedScene" uid="uid://qbmx03iibuuu" path="res://addons/godot-xr-tools/staging/scene_base.tscn" id="1"]
 [ext_resource type="Script" uid="uid://clipxhr1jpdbq" path="res://scenes/demo_scene_base.gd" id="2_a3nc2"]
@@ -21,7 +21,7 @@
 [ext_resource type="PackedScene" uid="uid://cs6dxfu5owcgo" path="res://assets/meshes/interactables/lever_smooth.tscn" id="14"]
 [ext_resource type="PackedScene" uid="uid://cll4pk3kuuq1" path="res://assets/meshes/interactables/lever_zero.tscn" id="15"]
 [ext_resource type="PackedScene" uid="uid://dxgv8axd355m7" path="res://assets/meshes/interactables/lever_snap.tscn" id="16"]
-[ext_resource type="Script" uid="uid://cab4ddkrpscjd" path="res://SpawnCapsule.gd" id="16_ed451"]
+[ext_resource type="Script" path="res://SpawnCapsule.gd" id="16_ed451"]
 [ext_resource type="PackedScene" uid="uid://bnckmqfewiysy" path="res://assets/meshes/interactables/joystick_snap.tscn" id="17"]
 [ext_resource type="PackedScene" uid="uid://bvgjfffe0w2uu" path="res://assets/meshes/interactables/joystick_smooth.tscn" id="18"]
 [ext_resource type="PackedScene" uid="uid://dtrftty6i383g" path="res://assets/meshes/interactables/joystick_zero.tscn" id="19"]
@@ -36,13 +36,13 @@
 [ext_resource type="Material" uid="uid://hwmploo5xam8" path="res://assets/wahooney.itch.io/blue_grid.tres" id="33_8a2me"]
 [ext_resource type="Texture2D" uid="uid://wy4dhe32410e" path="res://assets/meshes/Walls/Murs_MUR_Normal_Utility - Raw.png" id="33_fvhve"]
 [ext_resource type="Texture2D" uid="uid://3lawidhjd2at" path="res://assets/meshes/Walls/Murs_metal trc_BaseColor_ACES - ACEScg.1001.exr-metal trc_Alpha_Utility - Raw.1001.png" id="34_8ythh"]
-[ext_resource type="PackedScene" uid="uid://dy4rf7r5qwvri" path="res://ALEXIS/Scenes/Intégrations/clock.tscn" id="34_c4xim"]
+[ext_resource type="PackedScene" path="res://ALEXIS/Scenes/Intégrations/clock.tscn" id="34_c4xim"]
 [ext_resource type="Texture2D" uid="uid://xrm0huglit2h" path="res://assets/meshes/Walls/Murs_metal trc_Emission_ACES - ACEScg.1001.png" id="35_4emv3"]
-[ext_resource type="PackedScene" uid="uid://xpxn0xtfa5ku" path="res://ALEXIS/Scenes/Intégrations/workbench.tscn" id="35_8a2me"]
+[ext_resource type="PackedScene" path="res://ALEXIS/Scenes/Intégrations/workbench.tscn" id="35_8a2me"]
 [ext_resource type="PackedScene" uid="uid://gd5p4ifbwbsx" path="res://ALEXIS/Scenes/Intégrations/gear.tscn" id="35_exmss"]
 [ext_resource type="PackedScene" uid="uid://dubwqf787hicr" path="res://scenes/test_scene/objects/wrench/wrench.tscn" id="35_moq43"]
 [ext_resource type="Texture2D" uid="uid://wfntbnyfnuq6" path="res://assets/meshes/Walls/Murs_metal trc_Metallic_Utility - Raw.1001.exr-metal trc_Roughness_Utility - Raw.1001.png" id="36_47mlx"]
-[ext_resource type="PackedScene" uid="uid://bxsxvsrr83xo7" path="res://ALEXIS/Scenes/Intégrations/little_workbench.tscn" id="36_moq43"]
+[ext_resource type="PackedScene" uid="uid://6wm4ykrttcx4" path="res://ALEXIS/Scenes/Intégrations/little_workbench.tscn" id="36_moq43"]
 [ext_resource type="Texture2D" uid="uid://byhx433on7tnj" path="res://assets/meshes/Walls/Murs_metal trc_Normal_Utility - Raw.1001.png" id="37_86jhb"]
 [ext_resource type="Texture2D" uid="uid://2arnwvq1sj5t" path="res://assets/meshes/Walls/Murs_fer_BaseColor_ACES - ACEScg.1001.exr-fer_Alpha_Utility - Raw.1001.png" id="38_ccncr"]
 [ext_resource type="Texture2D" uid="uid://rxsp36sike7o" path="res://assets/meshes/Walls/Murs_fer_Emission_ACES - ACEScg.1001.png" id="39_2uhd3"]
@@ -2418,7 +2418,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_L" parent="XROrigin3D/LeftHand/LeftPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, -0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=93767868]
+[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=258010057]
 bones/1/rotation = Quaternion(0.323537, -2.5658142e-05, -0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, -0.04151748, -0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, 0.02097099, 0.010327632, 0.9986392)
@@ -2536,7 +2536,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_R" parent="XROrigin3D/RightHand/RightPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=1503292264]
+[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=1737582129]
 bones/1/rotation = Quaternion(0.323537, 2.5658142e-05, 0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, 0.04151748, 0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, -0.020970985, -0.010327632, 0.9986392)

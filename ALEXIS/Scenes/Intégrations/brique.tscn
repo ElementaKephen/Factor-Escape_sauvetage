@@ -4,52 +4,70 @@
 [ext_resource type="PackedScene" uid="uid://c25yxb0vt53vc" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_hand_left.tscn" id="2_8wc00"]
 [ext_resource type="PackedScene" uid="uid://ctw7nbntd5pcj" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_hand_right.tscn" id="3_nyvuj"]
 [ext_resource type="PackedScene" uid="uid://da2qgxxwwitl6" path="res://addons/godot-xr-tools/objects/highlight/highlight_ring.tscn" id="4_dcva8"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_loxk1"]
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_js0rg"]
-_surfaces = [{
-"aabb": AABB(-0.11671412, -0.037266873, -0.070054695, 0.23342824, 0.074533746, 0.14010939),
-"format": 34896613377,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAACAAMABAACAAEAAwACAAQABQABAAAAAwAFAAAABQAGAAEABAABAAYAAwAHAAUAAwAEAAcABwAGAAUABwAEAAYA"),
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 8,
-"vertex_data": PackedByteArray("AAD/////AAAAAAAA//8AAAAAAAAAAAAAAAD//wAAAAD//wAAAAAAAP///////wAA//8AAP//AAD/////AAAAAA==")
-}]
-blend_shape_mode = 0
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_yu73b"]
-resource_name = "brique boulonnée_Cube_002"
-_surfaces = [{
-"aabb": AABB(-0.11671412, -0.037266873, -0.070054695, 0.23342824, 0.074533746, 0.14010939),
-"attribute_data": PackedByteArray("M5weBgjOHgYIzstjM5zLYwsAcXALAJs+HZybPh2ccXDz/8tjHs7LYx7OHgbz/x4GHZwezh2c8/8LAPP/CwAezjOc8/8znOFj4PnhY+D58/8LAHFwHZxxcB2cHs4LAB7O"),
-"format": 34896613399,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"),
-"material": SubResource("StandardMaterial3D_loxk1"),
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 24,
-"vertex_data": PackedByteArray("AAD/////VNUAAAAA//9U1QAAAAAAAFTVAAD//wAAVNUAAP//AAD//wAAAAAAAP////8AAAAA////////AAD///////8AAFTV//8AAAAAVNX//wAA//9U1f///////1TV////////AID//wAA//8AgAAAAAD//wCAAAD/////AID//wAAAABU1QAAAAAAAFTVAAAAAP//VNX//wAA//9U1QAA//8AAP+//////wAA/7//////////vwAA//////+/VFWqqlRVqqpVVaqqVVWqqv///3////9/////f////3+qKqoqqiqqKqoqqiqqKqoq/3////9/////f////3///6oqVNWqKlTVqipU1aoqVNX///9/////f////3////9/")
-}]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_js0rg")
+[ext_resource type="Texture2D" uid="uid://cwujs42dswvdj" path="res://assets/meshes/assembly_pieces/assembly_pieces_brique_BaseColor.1001-brique_Alpha.png" id="5_nykws"]
+[ext_resource type="Texture2D" uid="uid://dadh2mlnhcvdj" path="res://assets/meshes/assembly_pieces/assembly_pieces_brique_Emission.png" id="6_mj0op"]
+[ext_resource type="Texture2D" uid="uid://rboh35nyyrco" path="res://assets/meshes/assembly_pieces/assembly_pieces_brique_Metallic.1001-brique_Roughness.png" id="7_a15xm"]
+[ext_resource type="Texture2D" uid="uid://sj41ulev4y4m" path="res://assets/meshes/assembly_pieces/assembly_pieces_brique_Normal.png" id="8_bftrn"]
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_nykws"]
 points = PackedVector3Array(-0.11671412, -0.037266873, -0.070054695, -0.11671412, 0.037266873, -0.070054695, 0.11671412, -0.037266873, -0.070054695, -0.11671412, -0.037266873, 0.070054695, -0.11671412, 0.037266873, 0.070054695, 0.11671412, 0.037266873, -0.070054695, 0.11671412, -0.037266873, 0.070054695, 0.11671412, 0.037266873, 0.070054695)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2vrap"]
+resource_name = "brique"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("5_nykws")
+metallic = 1.0
+metallic_texture = ExtResource("7_a15xm")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("7_a15xm")
+roughness_texture_channel = 1
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+emission_texture = ExtResource("6_mj0op")
+normal_enabled = true
+normal_texture = ExtResource("8_bftrn")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_acry7"]
+_surfaces = [{
+"aabb": AABB(-0.11671412, -0.037266873, -0.070054695, 0.23342824, 0.074533746, 0.14010939),
+"format": 34896613377,
+"index_count": 324,
+"index_data": PackedByteArray("DwAdAB4ACAAeAB0ADwAeAB8AHgARAB8AHgAIABEAEQAgAB8ADwAfAAsACwAfACAADwAAAB0ACgAPAAsAEAAAAA8ACgAQAA8AEAAhAAAAIgAdAAAAIQAiAAAAIgAjAB0ACAAdACMAIQAUACIAIwAiABMAEwAiABQACAAjACQAIwATACQAEAAlACEAFAAhACUAEAABACUACgABABAAFAAlACYAJwAlAAEAJwAmACUAAwAnAAEACgADAAEAFgAmACcAAwAXACcAFgAnABcAKAAUACYAFgAoACYAKAAVABQAEwAUABUAFgApACgAFQAoACkACQATABUAFQApACoACQAVACoADQAqACkAEwAJACsAEwArACQABQAJACoABQArAAkABQAqAA0AEgAkACsACAAkABIABQAsACsAEgArACwAHAAsAAUADQAcAAUALQASACwAHAAtACwADAAIABIALQAMABIADAARAAgAHAAuAC0ADAAtAC4ADAAvABEAEQAvACAADAAuADAADAAwAC8AMAAaAC8AGgAgAC8AMQAwAC4AMAAxABoAHAAEAC4AMQAuAAQAGwAEABwADQAbABwAMgAxAAQAGwAyAAQADgAaADEAMgAOADEAGwAzADIADgAyADMADQAHABsAGwAHADMADQACAAcADQApAAIAFgACACkAAgAYAAcAAgAWABgAGAAzAAcAFgAXABgAGAA0ADMANAAYABcADgAzADQANAAXADUADgA0ADUAFwA2ADUAFwADADYACgA2AAMADgA1ABkAGQA1ADYADgAZABoACgA3ADYAGQA2ADcACwA3AAoABgAaABkABgAZADcACwAGADcAGgAGACAACwAgAAYA"),
+"lods": [0.051568355, PackedByteArray("DwAAAAgAEAAAAA8ACgAQAA8ACgABABAAEAABAAAACgAPAAsADwAIAAsACwADAAoACgADAAEACwAGAAMACAARAAsAEQAGAAsADAARAAgADAAGABEADAAIABIACAAJABIACAAAAAkADAASAAUAEgAJAAUAAAATAAkAEwAAABQAAQAUAAAAEwAUABUAFQAUAAEACQATABUABQAJAAIACQAVAAIAFgAVAAEAFgACABUAFgABABcAAwAXAAEAAgAWABgAFgAXABgAFwADABkAGAAXABkABgAZAAMABgAaABkADgAYABkADgAZABoABAAaAAYADgAaAAQADAAEAAYADgAHABgABwAOAAQAAgAYAAcAGwAHAAQADQACAAcADQAHABsABQACAA0AGwAEABwAHAAEAAwADQAbABwAHAAMAAUADQAcAAUA"), 0.102704085, PackedByteArray("CAAJAAUACAAAAAkACQAAAAEACgABAAAACQABAAIABQAJAAIACgADAAEAAgABAAMACgAAAAsAAAAIAAsACwADAAoADAAIAAUADAALAAgABQACAA0ADAAGAAsACwAGAAMABAAMAAUADQAEAAUADAAEAAYADQACAAcAAgADAAcADQAHAAQADgADAAYADgAHAAMADgAGAAQABwAOAAQA"), 0.15405612, PackedByteArray("BQAAAAIABAAAAAUAAgAEAAUABAAGAAAAAgAHAAQABwAGAAQAAAABAAIABwADAAYAAwAAAAYAAgADAAcAAwABAAAAAgABAAMA"), 0.23108418, PackedByteArray("AAABAAIAAgABAAMAAwABAAAABAAAAAIABAADAAAAAgADAAQA")],
+"name": "brique",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 56,
+"vertex_data": PackedByteArray("CgFBAxX6AACMA0EDuwEAAIwDvfy7AQAAcvxBA7sBAAD0/r38FfoAAIwD//8V+gAA9P5BAxX6AABy/L38uwEAAIwDHQv//wAACgG9/BX6AABy/AAA6QUAAHL8AAAV+gAAcvzh9P//AACMA///6QUAAP//4fTpBQAAjAMAABX6AACMAwAA6QUAAHL8HQv//wAAjAPh9P//AAAAAOH0FfoAAAAAHQvpBQAAAADh9OkFAACMA+H0AAAAAHL8HQsAAAAAcvzh9AAAAAD//x0L6QUAAP//HQsV+gAAcvz//+kFAABy/P//FfoAAIABsgR//QAAjANBA0P+AABy/EEDQ/4AAH7+sgR//QAACgFBA+kFAAAAAB0LFfoAAAoBHQtD/gAACgHh9EP+AACAAbIEfwIAAAoBHQu7AQAAjAMdCwAAAAAKAeH0uwEAAIABTPt/AgAACgG9/OkFAACAAUz7f/0AAIwDvfxD/gAAcvy9/EP+AAB+/kz7f/0AAPT+HQtD/gAA9P7h9EP+AAD//+H0FfoAAPT+vfzpBQAAfv5M+38CAAD0/uH0uwEAAPT+HQu7AQAAfv6yBH8CAAD0/kED6QUAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7t4ha"]
+resource_name = "assembly_pieces_Cube_002"
+_surfaces = [{
+"aabb": AABB(-0.11671412, -0.037266873, -0.070054695, 0.23342824, 0.074533746, 0.14010939),
+"attribute_data": PackedByteArray("BgCT/uUAm7iVJOi4CgEWR5klawHkJ1a6l5g6lKWZ+P/WJphOopn1ThSXNbvYJpv/HSiKk7okY0cGAEIBSJd9ll2YBruSmbP+MykTuGcpW5PpJt1PdyMZRZklvP5RlwuUjpk5UGcpzZUTl8O4KimFuu0mV/5RI7+4TSMwu1Mkrv4oAuW6cSOLR00CP0dRAs5ESwFQAUmYRpU/l0OVk5hXlliY7LgPmPm5dSmWlGwol5QiKKSV6Cc5uDIoSrmlJdVP0CXNTqmaKE/WmjFQPClNuQaX+rnWmrv+q5rD/9ElaP+lJV/+TgGH/jQAnP88Ac7/4gC5umMk+P9sJcX/LgGruZgkBbtLJPa5QiP1uTgCrrkuAnO4UwEIRnAkU0ZnI1BGXQIJRr0kRUUHAflEMwA5ADwBBgBiJDAAUCR3AWslYgA="),
+"format": 34896613399,
+"index_count": 324,
+"index_data": PackedByteArray("FwAlACYADwAmACUADwAlACcAFwAGACUADwAnACgADwAoABoAGgAoACkAJgAPABkAEgAPABoAEgAZAA8AJgAZACoAFwAmACoAGQArACoAGQAsACsAEgAsABkAEgAtACwAEgAuAC0AEwAqACsAFwAqABMAEwArAAwAEwAMAC8AEwAvABQAFAAXABMAFAAvADAAFAAwAAgAFAAIAAkAFAAYABcAFAAJABgAGAAGABcAGAAJADEAGAAyAAYAGAAxADIAEgAzAC4AMwASABoAGwAuADMAMwAaADQAGwAzADQAGgApADQAGwAFAC4ACgA0ACkAGwA0AAoACgApABAACgAQADUACgA1ABEAEQAbAAoAEQA1ADYAEQA2AAcAEQAHAAsAEQAcABsAEQALABwAHAAFABsAHAALADcAHAA4AAUAHAA3ADgAOQA6AAAAOQA7ADoAPAA5AAAAOwA5AB8APAAgADkAOwAfAD0AHwA5ACAAHwA+AD0AHwAWAD4AIAA8AD8AFgAfAB4AHwAgAB4AFgAeAEAAHgBBAEAAQgAeACAAHgBCAEEAIAA/AEMAQgAgAEMAHQBBAEIAHQBCAEMAHQACAEEARABDAD8AHQBDAEQARAA/AAEAAwBEAAEAAwAiAEQAHQBEACIAIgADAEUAAgAdACEAHQAiACEAAgAhAA0AIQBGAA0ARwAhACIAIQBHAEYAIgBFAEgARwAiAEgAFQBGAEcAFQBHAEgAFQBJAEYAIwBIAEUAFQBIACMAIwBFAEoADgAjAEoADgAkACMAFQAjACQAJAAOAEsAJABLAEwATQAkAEwAFQAkAE4ATQBOACQASQAVAE4ATgBNAE8ASQBOAAQATgBPAAQA"),
+"lods": [0.051568355, PackedByteArray("FwAGAA8AGAAGABcAGAAJAAYADwAGABAAFAAJABgAFAAYABcAFAAIAAkAFAAXABMAEwAIABQAFwAPABMAEwAMAAgADwAZABMAGQAMABMAEgAMABkAEgAZAA8AEgAFAAwAEgAPABoADwAQABoAGgAQAAoAEgAaAAoACgAQAAcAGwAFABIAGwASAAoAHAAFABsAHAALAAUAEQAbAAoAEQAcABsACgAHABEAEQALABwAEQAHAAsAHQACAB4AFgAeAAIAFgAfAB4AAAAfABYAHwAAACAAHwAgAB4AAQAgAAAAHgAgAAEAHQAeAAEAAgAdACEAHQABACIAHQAiACEAAwAiAAEAAgAhAA0AIgADACMAIQAiACMADgAjAAMAFQANACEAFQAhACMADQAVAAQADgAkACMAFQAjACQABAAkAA4AFQAkAAQA"), 0.102704085, PackedByteArray("DwAQAAoADwAGABAACgAQAAcACgAHABEAEQAHAAsAEQALAAUAEQAFAAoABQASAAoAEgAPAAoAEgAFAAwAEgATAA8AEgAMABMABgAPABMAEwAMAAgAFAAGABMAEwAIABQAFAAJAAYAFAAIAAkAFQANAAMADQAVAAQAFQAOAAQAFQADAA4AAgADAA0AAgABAAMAFgABAAIAFgAAAAEA"), 0.15405612, PackedByteArray("CgAGAAcABwAFAAoABQAGAAoABwALAAUABQAMAAYACAAGAAwACAAJAAYAAAABAAIAAgABAAMAAgADAA0ADQADAA4ADQAOAAQA"), 0.23108418, PackedByteArray("AAABAAIAAgABAAMAAgADAAQABQAGAAcABQAIAAYACAAJAAYA")],
+"material": SubResource("StandardMaterial3D_2vrap"),
+"name": "brique",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 80,
+"vertex_data": PackedByteArray("CgFBAxX6beSMA0EDuwFE8YwDvfy7ATPjcvxBA7sBM+P0/r38Ffpt5PT+vfwV+mvuCgFBAxX6a+6MA738uwHf+nL8QQO7Ad/6jANBA7sB4/qMA///Ffqn/HL8vfy7AeP69P5BAxX6bu5y/L38uwFE8fT+QQMV+vzBjAMdC///Fv4KAb38Ffpu7owD///pBdL6cvzh9P//Fv5y/AAAFfqn/HL8AADpBdL6///h9OkFb98KAb38Ffr8wYwDAAAV+uT8jAMAAOkF7vpy/B0L//+Y/YwD4fT//5j9cvz//xX65Pxy/P//6QXu+owD4fQAAIz1AADh9OkFtdQAAOH0FfoWzQAAHQvpBW/fcvzh9AAAvP9y/B0LAACM9f//HQvpBbTU//8dCxX6Fs2AAbIEf/0D94wDQQND/qb9CgEdC0P+f/sKAeH0Q/4/+4ABTPt//bv2cvxBA0P+Pv1+/rIEf/289vT+HQtD/j/79P7h9EP+f/t+/kz7f/0D9/T+QQPpBU7pfv6yBH8CqOyAAbIEfwKh7AoBQQPpBVLpcvy9/EP+pv2MA738Q/4+/QoBvfzpBU7pgAFM+38CqOx+/kz7fwKh7PT+vfzpBVLpAAAdCxX6u9WAAbIEf/0r2QoBHQtD/t3LCgFBA+kFCfEKAeH0Q/7IwIABTPt//Zu5gAGyBH8CQvsKAb386QXdyYABTPt/Am7ZCgHh9LsB+OQKAR0LuwGg7owDHQsAALz/fv6yBH8Cbtl+/kz7fwJC+/T+4fS7AaDu9P4dC7sB+OT0/r386QUJ8fT+QQPpBd3Jfv6yBH/9m7n0/h0LQ/7IwPT+4fRD/t3L///h9BX6u9V+/kz7f/0r2YjM9e2fUEJK8LuRtA5EbUt2MwkS3SyhGCHTXecTeVXV64apKrGqCPnXeL62TVX2BqKYI1Nfr7y1jRd5Q+T1W/ZcZ9usXXrBwhoKowknh0BJoYU9PcUtWSlx6IW8XMmk+FK9OvqTidV1a3YpiqI2WgesQsQFK8IwvqbTVM4G24HSOdKl1ho8MjnTPc5BWCyqMfgkfS2Q4VPowNxs+G31Ld47XqyKb2iInmOHq1yPl3Zhw6FSdZEK0SFtHqsXK5XeRPWSQjU0tRbt4sTO6j4jkgebeFOj02oguwltvMrJSugSHDswFVjVGt2h1EP1dt+j6PbLuuOX5nncF/K9xyvLHtfG2W65/srkuifL5sY7y3fO5MPMxgA1GkXTNOAowzSHMdc0GDkINEQcOCaQRucNQThnGYUjiSBbF6Yq5CJdK7sK")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_acry7")
 
 [node name="Brique" type="RigidBody3D" unique_id=1195133289 groups=["Produit"]]
 collision_layer = 5
 collision_mask = 196615
 freeze_mode = 1
 script = ExtResource("1_cqmdx")
-
-[node name="brique" type="MeshInstance3D" parent="." unique_id=1380153321]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.00091421604, 0, 0)
-mesh = SubResource("ArrayMesh_yu73b")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1514622216]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.00091421604, 0, 0)
@@ -62,3 +80,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22455019, 0.053385578, -0.
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22917111, 0.047982156, -0.11348599)
 
 [node name="HighlightRing" parent="." unique_id=1668205019 instance=ExtResource("4_dcva8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="brique" type="MeshInstance3D" parent="." unique_id=1514828904 groups=["Produit"]]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+mesh = SubResource("ArrayMesh_7t4ha")
+skeleton = NodePath("")
