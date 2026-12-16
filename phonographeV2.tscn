@@ -70,6 +70,7 @@
 [ext_resource type="Texture2D" uid="uid://c8tuf08pa1vag" path="res://assets/meshes/phonographe/phonographe_metal 2_Metallic_Utility - Raw.exr-metal 2_Roughness_Utility - Raw.png" id="68_n58e0"]
 [ext_resource type="Texture2D" uid="uid://vh42e6e8co5x" path="res://assets/meshes/phonographe/phonographe_metal 2_Normal_Utility - Raw.png" id="69_qteff"]
 [ext_resource type="Script" uid="uid://dlojnwxo25bky" path="res://addons/godot-xr-tools/interactables/interactable_handle.gd" id="70_tdjr8"]
+[ext_resource type="AudioStream" uid="uid://d4b5ct1b4t64i" path="res://PIERRE menhir/idoberg-bells-melody-loop-266598.mp3" id="71_ng4fm"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_31emb"]
 
@@ -1207,7 +1208,6 @@ shadow_mesh = SubResource("ArrayMesh_i7qcw")
 transform = Transform3D(0.99999994, 0, 1.7320508, 0, 2, 0, -1.7320508, 0, 0.99999994, 0.062149215, 0.43087283, -0.17157072)
 
 [node name="InteractableHinge" type="Node3D" parent="HingeOrigin" unique_id=128230448]
-transform = Transform3D(0.9659258, 0, 0.25881913, 0, 1, 0, -0.25881913, 0, 0.9659258, -0.00013423897, 0.0034057498, -0.00021545589)
 script = ExtResource("61_pdq5h")
 hinge_limit_min = -360.0
 hinge_limit_max = 360.0
@@ -1308,3 +1308,7 @@ skeleton = NodePath("")
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_mtkaw")
 skeleton = NodePath("")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=989260630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.026340261, 0.87958896, 0)
+stream = ExtResource("71_ng4fm")

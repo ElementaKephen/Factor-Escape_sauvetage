@@ -49,5 +49,5 @@ func _CheckRotationAndKillTween():
 	if current_rotation_hour == Needle_hour_rotation_for_win and current_rotation_minutes == Needle_minutes_rotation_for_win:
 		clock_win.emit()
 	else:
-		print($Needles/PIVOT/Needle_hour.rotation_degrees, $Needles/PIVOT/Needle_minutes.rotation_degrees, Needle_hour_rotation_for_win, Needle_minutes_rotation_for_win)
+		#print($Needles/PIVOT/Needle_hour.rotation_degrees, $Needles/PIVOT/Needle_minutes.rotation_degrees, Needle_hour_rotation_for_win, Needle_minutes_rotation_for_win)
 		tween = null
