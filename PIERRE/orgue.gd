@@ -5,14 +5,14 @@ var MELODIESECRET: Array[int] = [0,3,2,0,0]
 var MELODIE_EN_COURS: Array[int] = []
 var CurrentCodeSize: int = 0
 
-@onready var cubes: Array[Area3D] = [
-	get_node("Cube1"), get_node("Cube2"), get_node("Cube3"), get_node("Cube4")
+@onready var pédales: Array[Area3D] = [
+	get_node("orgue_pédales/pedale_01/Area3D_01"), get_node("orgue_pédales/pedale_01/Area3D_02"), get_node("orgue_pédales/pedale_01/Area3D_03"), get_node("orgue_pédales/pedale_01/Area3D_04")
 ]
 
-#  Attribution des cubes dans la liste pour func _on_cube_touche
+#  Attribution des pédales dans la liste pour func _on_cube_touche
 func _ready() -> void:
-	for i in cubes.size():
-		cubes[i].area_entered.connect(_on_cube_touche.bind(i))
+	for i in pédales.size():
+		pédales[i].area_entered.connect(_on_cube_touche.bind(i))
 
 func _on_cube_touche(autre: Node3D, i):
 	if not autre.is_in_group(GROUPE_MAIN):
@@ -20,22 +20,22 @@ func _on_cube_touche(autre: Node3D, i):
 	if i == 0:
 		MELODIE_EN_COURS += [i]
 		CurrentCodeSize += 1
-		$Son1.play()
+		$"orgue_pédales/Sons/Son1".play()
 		print(MELODIE_EN_COURS)
 	elif i == 1:
 		MELODIE_EN_COURS += [i]
 		CurrentCodeSize += 1
-		$Son2.play()
+		$"orgue_pédales/Sons/Son2".play()
 		print(MELODIE_EN_COURS)
 	elif i == 2:
 		MELODIE_EN_COURS += [i]
 		CurrentCodeSize += 1
-		$Son3.play()
+		$"orgue_pédales/Sons/Son3".play()
 		print(MELODIE_EN_COURS)
 	elif i == 3:
 		MELODIE_EN_COURS += [i]
 		CurrentCodeSize += 1
-		$Son4.play()
+		$"orgue_pédales/Sons/Son4".play()
 		print(MELODIE_EN_COURS)
 		
 	if CurrentCodeSize == 5:
