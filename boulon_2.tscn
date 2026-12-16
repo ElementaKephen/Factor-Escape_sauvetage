@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b0vgmkcfyl7ip"]
+
+[ext_resource type="PackedScene" uid="uid://bvwaotlnfusbl" path="res://boulon.glb" id="1_jmm3t"]
+
+[node name="boulon2" unique_id=683913421 groups=["boulon"] instance=ExtResource("1_jmm3t")]
+
+[node name="boulon" parent="." index="0" unique_id=1949528835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="tige filetée" parent="." index="1" unique_id=1995580597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
