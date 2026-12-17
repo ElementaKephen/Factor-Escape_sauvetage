@@ -179,24 +179,28 @@ shadow_mesh = SubResource("ArrayMesh_wf56l")
 
 [node name="Exit" type="Node3D" unique_id=2050412465]
 
-[node name="exit_body" type="Node3D" parent="." unique_id=1785722925]
+[node name="Charnière" type="Node3D" parent="." unique_id=1127162197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1816537, -0.5616187)
 
-[node name="porte" type="MeshInstance3D" parent="exit_body" unique_id=52552420]
+[node name="exit_body" type="Node3D" parent="Charnière" unique_id=1785722925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.1816537, 0.5616187)
+
+[node name="porte" type="MeshInstance3D" parent="Charnière/exit_body" unique_id=52552420]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018103514, 0.016919136, -0.5560584)
 mesh = SubResource("ArrayMesh_ycr82")
 skeleton = NodePath("")
 
-[node name="jsp_le_nom" type="MeshInstance3D" parent="exit_body" unique_id=699209734]
+[node name="jsp_le_nom" type="MeshInstance3D" parent="Charnière/exit_body" unique_id=699209734]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.062891945, 1.0495806, 0.44139904)
 mesh = SubResource("ArrayMesh_sphkt")
 skeleton = NodePath("")
 
-[node name="truc_pousser" type="MeshInstance3D" parent="exit_body" unique_id=1505114855]
+[node name="truc_pousser" type="MeshInstance3D" parent="Charnière/exit_body" unique_id=1505114855]
 transform = Transform3D(0.43912035, 2.9802322e-08, -0.8984283, 0.8984283, 0, 0.43912044, 2.9802322e-08, -1.0000001, -1.1920929e-07, 0.046774156, 0.99808306, -0.056110047)
 mesh = SubResource("ArrayMesh_jp5v6")
 skeleton = NodePath("")
 
-[node name="support_pouser_2" type="MeshInstance3D" parent="exit_body" unique_id=256686313]
+[node name="support_pouser_2" type="MeshInstance3D" parent="Charnière/exit_body" unique_id=256686313]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018103514, 0.016919136, -0.5560584)
 mesh = SubResource("ArrayMesh_fxaqg")
 skeleton = NodePath("")

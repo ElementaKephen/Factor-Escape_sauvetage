@@ -1,10 +1,33 @@
 extends Node3D
 
 var Capsulescene = preload("res://capsule.tscn")
-@onready var spawnpoint: Marker3D = $Capsule_Spawn/Spawnpoint
+var Tuyau_X = preload("res://ALEXIS/Scenes/Tuyaux/tuyau_x.tscn")
+var Tuyau_I = preload("res://ALEXIS/Scenes/Tuyaux/tuyau_I.tscn")
+var Tuyau_l = preload("res://ALEXIS/Scenes/Tuyaux/tuyau_l.tscn")
 
+@onready var cap_spawnpoint: Marker3D = $Cap_Spawnpoint
+@onready var pipe_spawnpoint: Marker3D = $Pipe_Spawnpoint
 
 func _on_enigme_win() -> void:
+	var win_count = 0
+	win_count += 1
+	print(win_count)
+	if win_count == 1:
+		var Tuyau_X = Tuyau_X.instantiate()
+		add_child(Tuyau_X)
+		Tuyau_X.global_position = pipe_spawnpoint.global_position
+		await get_tree().create_timer(2).timeout
+		var Tuyau_I = Tuyau_I.instantiate()
+		add_child(Tuyau_I)
+		Tuyau_I.global_position = pipe_spawnpoint.global_position
+	elif win_count == 2:
+		var Tuyau_I = Tuyau_I.instantiate()
+		add_child(Tuyau_I)
+		Tuyau_I.global_position = pipe_spawnpoint.global_position
+		await get_tree().create_timer(2).timeout
+		var Tuyau_l = Tuyau_I.instantiate()
+		add_child(Tuyau_l)
+		Tuyau_l.global_position = pipe_spawnpoint.global_position
 	var capsule = Capsulescene.instantiate()
 	add_child(capsule)
-	capsule.global_position = spawnpoint.global_position
+	capsule.global_position = cap_spawnpoint.global_position

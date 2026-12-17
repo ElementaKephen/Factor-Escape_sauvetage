@@ -1,7 +1,6 @@
 extends Node3D
 
 const GRP_MAIN := "Groupe_Main"
-# 0 2 3 
 const MELODIE_SECRETE: Array[int] = [0, 2, 3, 1, 0, 2, 0, 2, 3, 2, 2, 2]
 var MELODIE_EN_COURS: Array[int] = []
 

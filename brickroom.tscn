@@ -2,4 +2,41 @@
 
 [ext_resource type="PackedScene" uid="uid://b6av7thryfhes" path="res://assets/meshes/Walls_room/Brickroom.glb" id="1_41ra4"]
 
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_41ra4"]
+points = PackedVector3Array(1, 1, 1, 1, 1, -1, -1, 1, 1, 1, -1, 1, 1, -1, -1, -1, 1, -1, -1, -1, 1, -1, -1, -1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_cjd4a"]
+points = PackedVector3Array(1, 1, 0, 1, 1, -2, -1, 1, 0, 1, -1, 0, 1, -1, -2, -1, 1, -2, -1, -1, 0, -1, -1, -2)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_hlmqn"]
+points = PackedVector3Array(1, 1, 1, 1, 1, -1, -1, 1, 1, 1, -1, 1, 1, -1, -1, -1, 1, -1, -1, -1, 1, -1, -1, -1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u7gp0"]
+size = Vector3(2.3834229, 5.363739, 0.71551514)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sv1i0"]
+size = Vector3(0.98168945, 2.6805267, 1)
+
 [node name="Brickroom" unique_id=991354424 instance=ExtResource("1_41ra4")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="0" unique_id=1884897817]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1780740996]
+transform = Transform3D(0.3365376, 0, 0, 0, 1.4593391, 0, 0, 0, 3.259348, -0.82852393, 1.2093301, -0.0012738436)
+shape = SubResource("ConvexPolygonShape3D_41ra4")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" index="1" unique_id=665764870]
+transform = Transform3D(-0.40125713, 0, -1.2662695e-06, 0, 1.7399846, 0, 1.3074617e-07, 0, -3.886153, -9.926852, 1.2093301, -5.5799303)
+shape = SubResource("ConvexPolygonShape3D_cjd4a")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D" index="2" unique_id=1374328921]
+transform = Transform3D(1.4509788, 0, 0, 0, 1.684617, 0, 0, 0, -0.17471628, -3.756129, 1.2093301, 4.065027)
+shape = SubResource("ConvexPolygonShape3D_hlmqn")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D" index="3" unique_id=799432027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3170776, 2.1204681, -2.138092)
+shape = SubResource("BoxShape3D_u7gp0")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D" index="4" unique_id=290000489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.728645, 3.4510164, -2.1384618)
+shape = SubResource("BoxShape3D_sv1i0")

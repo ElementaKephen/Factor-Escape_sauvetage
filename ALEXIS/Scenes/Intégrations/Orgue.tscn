@@ -1074,6 +1074,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_whivj")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_nyehf"]
+size = Vector3(4.071167, 3.701233, 1.699585)
+
 [node name="Orgue" type="Node3D" unique_id=2002092799]
 script = ExtResource("1_swgqt")
 
@@ -1270,6 +1273,12 @@ skeleton = NodePath("")
 
 [node name="Buzzzer" type="AudioStreamPlayer3D" parent="." unique_id=955025647]
 stream = ExtResource("25_nyehf")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1809872308]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2014568808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6907349, 1.3506165, -0.34979248)
+shape = SubResource("BoxShape3D_nyehf")
 
 [connection signal="pedale_pressee" from="orgue_pédales/pedale_01/Area3D_01" to="." method="_on_zone_entree"]
 [connection signal="pedale_pressee" from="orgue_pédales/pedale_02/Area3D_02" to="." method="_on_zone_entree"]

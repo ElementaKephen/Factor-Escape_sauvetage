@@ -54,7 +54,7 @@
 [ext_resource type="Texture2D" uid="uid://cyrpm3w35gpc7" path="res://assets/meshes/conveyor/Convoyeurs_VIS_Normal_Utility - Raw.png" id="28_gjm4x"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6it4j"]
-size = Vector3(5.2375183, 7.193878, 4.222763)
+size = Vector3(4.7546234, 7.193878, 6.6064987)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_oeou3"]
 size = Vector3(6.3227997, 7.217285, 0.81848145)
@@ -1662,7 +1662,7 @@ shadow_mesh = SubResource("ArrayMesh_o5ma7")
 [node name="StaticBody3D" type="StaticBody3D" parent="cuve_Body" unique_id=696285485]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="cuve_Body/StaticBody3D" unique_id=1840425587]
-transform = Transform3D(1, 8.881784e-16, 4.9960036e-16, 8.881784e-16, 1, 0, -2.7811087e-14, 0, 1, -4.1105804, 3.096939, 0.8255691)
+transform = Transform3D(1, 8.881784e-16, 4.9960036e-16, 8.881784e-16, 1, 0, -2.7811087e-14, 0, 1, -4.352028, 3.096939, 2.017437)
 shape = SubResource("BoxShape3D_6it4j")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="cuve_Body/StaticBody3D" unique_id=560293638]

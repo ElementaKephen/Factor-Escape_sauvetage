@@ -3,7 +3,9 @@ extends Node3D
 @onready var Gear_01: float = -150.0 #Needle_hour (+5h)
 @onready var Gear_02: float = 90 #Needle_minutes (-15min)
 @onready var Gear_03: float = 90 #Needle_hour (-3h) 
-@onready var Gear_04: float = 60 #Needle_minutes (-10min) 
+@onready var Gear_04: float = 60 #Needle_minutes (-10min)
+
+@onready var clock_sound_win: AudioStreamPlayer3D = $Clock_sound
 
 # Rotation for win
 var Needle_hour_rotation_for_win = Vector3(240, 0, 0)
@@ -48,6 +50,7 @@ func _CheckRotationAndKillTween():
 	
 	if current_rotation_hour == Needle_hour_rotation_for_win and current_rotation_minutes == Needle_minutes_rotation_for_win:
 		clock_win.emit()
+		clock_sound_win.play()
 	else:
 		#print($Needles/PIVOT/Needle_hour.rotation_degrees, $Needles/PIVOT/Needle_minutes.rotation_degrees, Needle_hour_rotation_for_win, Needle_minutes_rotation_for_win)
 		tween = null

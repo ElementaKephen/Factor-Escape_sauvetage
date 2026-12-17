@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://crqvvx41nfopt" path="res://Jules/tube.gd" id="1_2fuid"]
 [ext_resource type="Texture2D" uid="uid://cqth2wgbx4ibn" path="res://Jules/monte charge_carre_BaseColor_ACES - ACEScg.exr-carre_Alpha_Utility - Raw.png" id="2_7no2t"]
-[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="2_m38jd"]
 [ext_resource type="Texture2D" uid="uid://c3x8e4clmm15u" path="res://Jules/monte charge_carre_Emission_ACES - ACEScg.png" id="3_qwqcr"]
 [ext_resource type="Texture2D" uid="uid://cmif5lmej8k3w" path="res://Jules/monte charge_carre_Metallic_Utility - Raw.exr-carre_Roughness_Utility - Raw.png" id="4_4mx7x"]
 [ext_resource type="Texture2D" uid="uid://rlrnlnoyxqft" path="res://Jules/monte charge_carre_Normal_Utility - Raw.png" id="5_17ad8"]
@@ -36,10 +35,6 @@
 [ext_resource type="Texture2D" uid="uid://qnsg01bg0ps3" path="res://Jules/monte charge_bouton_Emission_ACES - ACEScg.png" id="27_vs753"]
 [ext_resource type="Texture2D" uid="uid://dwjs58227fs02" path="res://Jules/monte charge_bouton_Metallic_Utility - Raw.exr-bouton_Roughness_Utility - Raw.png" id="28_s6idc"]
 [ext_resource type="Texture2D" uid="uid://frybc38bl38a" path="res://Jules/monte charge_bouton_Normal_Utility - Raw.png" id="29_dq4et"]
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_e44im"]
-radius = 0.041992188
-height = 0.19619751
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_urehi"]
 resource_name = "Capsule"
@@ -88,7 +83,7 @@ length = 0.7
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("PickableObject/Capsule:position")
+tracks/0/path = NodePath("Capsule:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -100,7 +95,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("PickableObject/Capsule:rotation")
+tracks/1/path = NodePath("Capsule:rotation")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -115,7 +110,7 @@ resource_name = "capsule trade"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("PickableObject/Capsule:position")
+tracks/0/path = NodePath("Capsule:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -127,7 +122,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("PickableObject/Capsule:rotation")
+tracks/1/path = NodePath("Capsule:rotation")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -1042,27 +1037,20 @@ _data = {
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_gbjch"]
 height = 0.28621483
-radius = 0.08154297
+radius = 0.19189453
 
 [node name="Tube" type="Node3D" unique_id=775757927 node_paths=PackedStringArray("animationtrade", "animationspawn")]
 script = ExtResource("1_2fuid")
-animationtrade = NodePath("PickableObject/Capsule/Animationtrade")
+animationtrade = NodePath("Capsule/Animationtrade")
 animationspawn = NodePath("monte_charge_body/Animationspawn")
 
-[node name="PickableObject" parent="." unique_id=1599114786 instance=ExtResource("2_m38jd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0014869496, 0, -0.0007670522)
-
-[node name="CollisionShape3D" parent="PickableObject" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13542175, 0)
-shape = SubResource("CapsuleShape3D_e44im")
-
-[node name="Capsule" type="MeshInstance3D" parent="PickableObject" unique_id=250574561 groups=["Capsule"]]
+[node name="Capsule" type="MeshInstance3D" parent="." unique_id=250574561 groups=["Capsule"]]
 transform = Transform3D(100, 0, 0, 0, -4.3711384e-06, -99.99999, 0, 99.99999, -4.3711384e-06, 0, -0.13551927, 0)
 mesh = SubResource("ArrayMesh_ykw0f")
 skeleton = NodePath("")
 
-[node name="Animationtrade" type="AnimationPlayer" parent="PickableObject/Capsule" unique_id=295202965]
-root_node = NodePath("../../..")
+[node name="Animationtrade" type="AnimationPlayer" parent="Capsule" unique_id=295202965]
+root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_y3xoe")
 
 [node name="coude_016" type="MeshInstance3D" parent="." unique_id=607217145]
@@ -1156,7 +1144,6 @@ libraries/ = SubResource("AnimationLibrary_dq4et")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.006017804, -0.108594775, 0)
 shape = SubResource("CylinderShape3D_gbjch")
 
-[connection signal="animation_finished" from="PickableObject/Capsule/Animationtrade" to="." method="_on_animation_player_animation_finished"]
+[connection signal="animation_finished" from="Capsule/Animationtrade" to="." method="_on_animation_player_animation_finished"]
+[connection signal="area_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
 [connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
-
-[editable path="PickableObject"]

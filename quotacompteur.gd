@@ -3,9 +3,11 @@ extends Node
 var counter = 0
 var timer_started = false
 var has_done_quota = false
-var maximum = 10
+var maximum = 1
 @onready var timer= get_node("Timer")
 @onready var worktimer = get_node("Timer2")
+@onready var work_success: AudioStreamPlayer3D = $"../work_success"
+@onready var Back_to_work: AudioStreamPlayer3D = $"../Back_to_work"
 signal pause
 signal travail
 var red = Color(1.0,0.0,0.0,1.0)
@@ -35,6 +37,7 @@ func counter_plus():
 		has_done_quota = true
 		text_to_white()
 		_timer_launch()
+		work_success.play()
 	else :
 		text.counter.text = str(counter)
 
@@ -59,20 +62,21 @@ func _on_timer_timeout() -> void:
 	has_done_quota = false
 	travail.emit()
 	worktimer.start()
+	Back_to_work.play()
 
 func text_to_white():
-		text.minutes.modulate(white)
-		text.seconds.modulate(white)
-		text.counter.modulate(white)
-		text.max_counter.modulate(white)
-		text.operator.modulate(white)
+		text.minutes.set_modulate(white)
+		text.seconds.set_modulate(white)
+		text.counter.set_modulate(white)
+		text.max_counter.set_modulate(white)
+		text.operator.set_modulate(white)
 		
 func text_to_red():
-		text.minutes.modulate(red)
-		text.seconds.modulate(red)
-		text.counter.modulate(red)
-		text.max_counter.modulate(red)
-		text.operator.modulate(red)
+		text.minutes.set_modulate(red)
+		text.seconds.set_modulate(red)
+		text.counter.set_modulate(red)
+		text.max_counter.set_modulate(red)
+		text.operator.set_modulate(red)
 	
 func _on_worktimer_timeout() -> void:
 	if not has_done_quota :

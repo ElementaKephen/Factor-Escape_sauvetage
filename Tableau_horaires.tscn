@@ -179,7 +179,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_wgsnl")
 
-[node name="Node3D" type="Node3D" unique_id=77269908]
+[node name="Tableau" type="Node3D" unique_id=77269908]
 
 [node name="Horaire_tableau" type="MeshInstance3D" parent="." unique_id=6346626]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008088112, 1.7783003, 0.17155814)
