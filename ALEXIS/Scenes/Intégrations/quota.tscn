@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://dffuoxw4t5wot" path="res://ALEXIS/Scenes/Intégrations/Quota_horaire_texturé_Chaines_BaseColor.1001.exr-Chaines_Alpha.1001.png" id="8_pbgkg"]
 [ext_resource type="Texture2D" uid="uid://cxugxkduphg1i" path="res://ALEXIS/Scenes/Intégrations/Quota_horaire_texturé_Chaines_Metallic.1001.exr-Chaines_Roughness.1001.png" id="9_anflw"]
 [ext_resource type="Texture2D" uid="uid://c6fgb1igikddb" path="res://ALEXIS/Scenes/Intégrations/Quota_horaire_texturé_Chaines_Normal.1001.png" id="10_j5rlv"]
-[ext_resource type="Script" uid="uid://18j6ljmfcoua" path="res://ALEXIS/Scenes/Intégrations/label_counter.gd" id="11_86j2k"]
+[ext_resource type="Script" path="res://ALEXIS/Scenes/Intégrations/label_counter.gd" id="11_86j2k"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_logca"]
 resource_name = "Plaque metalique "
@@ -334,7 +334,7 @@ text = "10
 font_size = 96
 
 [node name="Timer" type="Timer" parent="." unique_id=744579286]
-wait_time = 5.0
+wait_time = 90.0
 one_shot = true
 
 [node name="Timer2" type="Timer" parent="." unique_id=222797984]

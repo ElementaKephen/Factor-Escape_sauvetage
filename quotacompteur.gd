@@ -3,7 +3,7 @@ extends Node
 var counter = 0
 var timer_started = false
 var has_done_quota = false
-var maximum = 1
+var maximum = 10
 @onready var timer= get_node("Timer")
 @onready var worktimer = get_node("Timer2")
 @onready var work_success: AudioStreamPlayer3D = $"../work_success"
