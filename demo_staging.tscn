@@ -6,7 +6,7 @@
 
 [node name="DemoStaging" unique_id=1642019392 instance=ExtResource("1")]
 script = ExtResource("2")
-main_scene = "uid://bqx54elivcbcj"
+main_scene = "uid://ctj6pb4b6orrb"
 
 [node name="LoadingScreen" parent="." index="2"]
 splash_screen = ExtResource("3_2an2h")

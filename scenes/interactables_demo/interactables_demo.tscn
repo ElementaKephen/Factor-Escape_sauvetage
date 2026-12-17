@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://bqx54elivcbcj"]
+[gd_scene format=4 uid="uid://ctj6pb4b6orrb"]
 
 [ext_resource type="PackedScene" uid="uid://qbmx03iibuuu" path="res://addons/godot-xr-tools/staging/scene_base.tscn" id="1"]
 [ext_resource type="Script" uid="uid://clipxhr1jpdbq" path="res://scenes/demo_scene_base.gd" id="2_a3nc2"]
@@ -29,7 +29,7 @@
 [ext_resource type="PackedScene" uid="uid://gd5p4ifbwbsx" path="res://ALEXIS/Scenes/Intégrations/gear.tscn" id="35_exmss"]
 [ext_resource type="PackedScene" uid="uid://dubwqf787hicr" path="res://scenes/test_scene/objects/wrench/wrench.tscn" id="35_moq43"]
 [ext_resource type="Texture2D" uid="uid://wfntbnyfnuq6" path="res://assets/meshes/Walls/Murs_metal trc_Metallic_Utility - Raw.1001.exr-metal trc_Roughness_Utility - Raw.1001.png" id="36_47mlx"]
-[ext_resource type="PackedScene" uid="uid://6wm4ykrttcx4" path="res://ALEXIS/Scenes/Intégrations/little_workbench.tscn" id="36_moq43"]
+[ext_resource type="PackedScene" uid="uid://bxsxvsrr83xo7" path="res://ALEXIS/Scenes/Intégrations/little_workbench.tscn" id="36_moq43"]
 [ext_resource type="Texture2D" uid="uid://byhx433on7tnj" path="res://assets/meshes/Walls/Murs_metal trc_Normal_Utility - Raw.1001.png" id="37_86jhb"]
 [ext_resource type="Texture2D" uid="uid://2arnwvq1sj5t" path="res://assets/meshes/Walls/Murs_fer_BaseColor_ACES - ACEScg.1001.exr-fer_Alpha_Utility - Raw.1001.png" id="38_ccncr"]
 [ext_resource type="Texture2D" uid="uid://rxsp36sike7o" path="res://assets/meshes/Walls/Murs_fer_Emission_ACES - ACEScg.1001.png" id="39_2uhd3"]
@@ -59,10 +59,10 @@
 [ext_resource type="Texture2D" uid="uid://cn78kracjc7jt" path="res://assets/meshes/conveyor/Cuve_final_Tuyaux_Normal_Utility - Raw.png" id="59_22vwq"]
 [ext_resource type="PackedScene" uid="uid://bjnie246b1x6v" path="res://ALEXIS/Scenes/Intégrations/Orgue.tscn" id="59_aahib"]
 [ext_resource type="PackedScene" uid="uid://d4e70fx4rjq5e" path="res://phonographeV2.tscn" id="60_2ipfm"]
-[ext_resource type="PackedScene" uid="uid://c05ix8ih2ssf1" path="res://ALEXIS/Scenes/Intégrations/book_open.tscn" id="60_2uhd3"]
+[ext_resource type="PackedScene" path="res://ALEXIS/Scenes/Intégrations/book_open.tscn" id="60_2uhd3"]
 [ext_resource type="Texture2D" uid="uid://dr6tej5qo347g" path="res://assets/meshes/conveyor/Cuve_final_Joint_BaseColor_ACES - ACEScg.png" id="60_17dy6"]
 [ext_resource type="PackedScene" uid="uid://diruu40ohq68x" path="res://exit_door.tscn" id="61_2uhd3"]
-[ext_resource type="PackedScene" uid="uid://c05nmjdwg77tv" path="res://ALEXIS/Scenes/Intégrations/book_closed.tscn" id="61_afexv"]
+[ext_resource type="PackedScene" path="res://ALEXIS/Scenes/Intégrations/book_closed.tscn" id="61_afexv"]
 [ext_resource type="Texture2D" uid="uid://uefv70j60yj0" path="res://assets/meshes/conveyor/Cuve_final_Joint_Metallic_Utility - Raw.1001-Joint_Roughness_Utility - Raw.png" id="61_wp4d8"]
 [ext_resource type="PackedScene" uid="uid://cf7158wjwpcmo" path="res://ALEXIS/Scenes/Intégrations/desk.tscn" id="62_afexv"]
 [ext_resource type="Texture2D" uid="uid://cnxwsqmwo1w" path="res://assets/meshes/conveyor/Cuve_final_Joint_Normal_Utility - Raw.png" id="62_yrqpx"]
@@ -74,8 +74,8 @@
 [ext_resource type="Texture2D" uid="uid://bf2kcjmg85wlq" path="res://assets/meshes/conveyor/Cuve_final_Cuve_Normal_Utility - Raw.png" id="68_6exnh"]
 [ext_resource type="PackedScene" uid="uid://bdladmb56vno8" path="res://ALEXIS/Scenes/Tuyaux/tuyau_I.tscn" id="85_afexv"]
 [ext_resource type="PackedScene" uid="uid://b6x2nadep7gt7" path="res://ALEXIS/Scenes/Tuyaux/tuyau_l.tscn" id="86_8gi4h"]
-[ext_resource type="PackedScene" uid="uid://dnp5aiujkkd7t" path="res://ROBIN/carrelage.tscn" id="90_8gi4h"]
-[ext_resource type="PackedScene" uid="uid://dsaipqx4g07l5" path="res://murs_brique&concrete.tscn" id="91_1nrbl"]
+[ext_resource type="PackedScene" path="res://ROBIN/carrelage.tscn" id="90_8gi4h"]
+[ext_resource type="PackedScene" path="res://murs_brique&concrete.tscn" id="91_1nrbl"]
 [ext_resource type="PackedScene" uid="uid://14yrhx7l5n0k" path="res://ALEXIS/Scenes/Tuyaux/réseau_tuyaux.tscn" id="93_tp114"]
 [ext_resource type="Texture2D" uid="uid://c4japfcnfc1xf" path="res://assets/meshes/Orgue/asset_ORGUE A VAPEUR_MACHINE_P_MACHINE_BaseColor_ACES - ACEScg.1001.png" id="99_xxa4d"]
 [ext_resource type="Texture2D" uid="uid://dkwsukeewl8gc" path="res://assets/meshes/Orgue/asset_ORGUE A VAPEUR_MACHINE_P_MACHINE_Metallic_Utility - Raw.1001-MACHINE_P_MACHINE_Roughness_Utility - Raw.png" id="100_28ky2"]
@@ -88,7 +88,7 @@
 [ext_resource type="Texture2D" uid="uid://c17q0in7b0m7m" path="res://assets/meshes/Walls_room/poutre_Poutre_Metallic.1001-Poutre_Roughness.png" id="107_k21df"]
 [ext_resource type="Texture2D" uid="uid://buert5rfwk6xa" path="res://assets/meshes/Walls_room/poutre_Poutre_Normal.png" id="108_nr7gw"]
 [ext_resource type="PackedScene" uid="uid://ce2gkffxa6ewj" path="res://assets/meshes/Walls_room/lampe suspendu.glb" id="117_7veku"]
-[ext_resource type="PackedScene" uid="uid://bu03wjr8s8oec" path="res://Tableau_horaires.tscn" id="118_ce3ns"]
+[ext_resource type="PackedScene" path="res://Tableau_horaires.tscn" id="118_ce3ns"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_afexv"]
 animation = &"Grip"
@@ -2041,7 +2041,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_L" parent="XROrigin3D/LeftHand/LeftPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, -0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=1003146049]
+[node name="Skeleton3D" parent="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L/Armature" index="0" unique_id=1496745250]
 bones/1/rotation = Quaternion(0.323537, -2.5658142e-05, -0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, -0.04151748, -0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, 0.02097099, 0.010327632, 0.9986392)
@@ -2159,7 +2159,7 @@ show_when_tracked = true
 [node name="Hand_Nails_low_R" parent="XROrigin3D/RightHand/RightPhysicsHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=193023689]
+[node name="Skeleton3D" parent="XROrigin3D/RightHand/RightPhysicsHand/Hand_Nails_low_R/Armature" index="0" unique_id=1792303078]
 bones/1/rotation = Quaternion(0.323537, 2.5658142e-05, 0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, 0.04151748, 0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, -0.020970985, -0.010327632, 0.9986392)
@@ -2908,7 +2908,7 @@ transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 22.106392, 1.762835, -0
 transform = Transform3D(8.742278e-08, 2, -1.7484555e-07, 2, -8.742278e-08, 0, -7.642742e-15, -1.7484555e-07, -2, -0.21475315, 0, 0)
 rotation_order = 0
 
-[node name="boulon" parent="Gameplay/Intéractibles/BRIK/boulon2" index="0" unique_id=705294510]
+[node name="boulon" parent="Gameplay/Intéractibles/BRIK/boulon2" index="0" unique_id=1949528835]
 mesh = SubResource("ArrayMesh_j2inf")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Gameplay/Intéractibles/BRIK/boulon2/boulon" index="0" unique_id=1625404887]
@@ -2946,6 +2946,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 22.0
 [connection signal="Gear_usable" from="Gameplay/Assets_Enigmes/Gear" to="Gameplay/Assets_Enigmes/Horloge" method="_GearMoveNeedles"]
 [connection signal="clock_win" from="Gameplay/Assets_Enigmes/Horloge" to="Spawnpoints" method="_on_enigme_win"]
 [connection signal="Orgue_win" from="Gameplay/Assets_Enigmes/Orgue" to="Spawnpoints" method="_on_enigme_win"]
+[connection signal="area_entered" from="Gameplay/Intéractibles/BRIK/boulon2/Area3D" to="." method="_on_area_3d_area_entered"]
 
 [editable path="XROrigin3D/LeftHand/LeftPhysicsHand"]
 [editable path="XROrigin3D/LeftHand/LeftPhysicsHand/Hand_Nails_low_L"]
